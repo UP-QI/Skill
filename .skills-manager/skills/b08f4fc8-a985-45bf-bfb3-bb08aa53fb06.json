@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b08f4fc8-a985-45bf-bfb3-bb08aa53fb06",
+  "path": "obsidian-cli",
+  "path_key": "obsidian-cli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

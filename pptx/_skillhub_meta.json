@@ -1,0 +1,12 @@
+{
+  "name": "PPT 演示文稿",
+  "installedAt": 1791163304794,
+  "source": "marketplace",
+  "version": "1.2.0",
+  "skillId": "skill_2096525080079265792",
+  "description_zh": "创建、读取、编辑 .pptx/.potx 演示文稿：幻灯片、版式、备注与模板。",
+  "description_en": "Creates, reads, and edits .pptx/.potx decks: slides, layouts, speaker notes, and templates.",
+  "iconSource": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/2a4cd129-9ecf-4971-996e-bc618cbd7921/d635fe26-8739-499f-a4ae-598111625e75.png",
+  "iconLocalPath": "C:\\Users\\34522\\.workbuddy\\skills\\pptx\\_icon.png",
+  "iconDownloadedFrom": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/2a4cd129-9ecf-4971-996e-bc618cbd7921/d635fe26-8739-499f-a4ae-598111625e75.png"
+}

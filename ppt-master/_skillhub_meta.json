@@ -1,0 +1,13 @@
+{
+  "name": "PPT生成专家",
+  "installedAt": 1794469444066,
+  "source": "marketplace",
+  "version": "1.1.0",
+  "skillId": "skill_2113160991037489152",
+  "pay_mode": 0,
+  "description_zh": "一句话，出一份能直接投屏的演示稿：汇报、路演、培训课件都能做，12 套专业视觉风格、单文件 HTML 翻页演示、一键导出矢量 PDF 与可编辑 PPTX，还带 9:16 竖屏口播与课件讲师备注。",
+  "description_en": "One sentence in, a presentation you can present today - reports, pitches and training decks, 12 visual styles, a single-file HTML deck with keyboard navigation, one-click vector PDF and fully editable PPTX, plus a 9:16 vertical keynote mode and speaker notes for teaching.",
+  "iconSource": "https://openplatform-cdn.codebuddy.cn/public/5b9f68ad-60ae-42e5-86b1-aa73a2e68da9/avatar/skill/au_038d1562-467.png",
+  "iconLocalPath": "C:\\Users\\34522\\.workbuddy\\skills\\ppt-master\\_icon.png",
+  "iconDownloadedFrom": "https://openplatform-cdn.codebuddy.cn/public/5b9f68ad-60ae-42e5-86b1-aa73a2e68da9/avatar/skill/au_038d1562-467.png"
+}

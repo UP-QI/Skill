@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37a8cb97-8c60-4330-a0ba-4749427e275f",
+  "path": "totorosir-workbuddy-score",
+  "path_key": "totorosir-workbuddy-score",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

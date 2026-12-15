@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86cf8762-b489-4616-a4c3-3a1fab28e22c",
+  "path": "ppt-master",
+  "path_key": "ppt-master",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

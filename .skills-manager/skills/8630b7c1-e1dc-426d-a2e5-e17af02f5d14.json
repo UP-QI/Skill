@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8630b7c1-e1dc-426d-a2e5-e17af02f5d14",
+  "path": "json-canvas",
+  "path_key": "json-canvas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

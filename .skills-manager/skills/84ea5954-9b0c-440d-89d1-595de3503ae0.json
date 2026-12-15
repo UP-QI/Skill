@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84ea5954-9b0c-440d-89d1-595de3503ae0",
+  "path": "buddy-gas-station",
+  "path_key": "buddy-gas-station",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

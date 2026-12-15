@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69b209dd-03d4-4b9e-ab6d-d28703fd370b",
+  "path": "defuddle",
+  "path_key": "defuddle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

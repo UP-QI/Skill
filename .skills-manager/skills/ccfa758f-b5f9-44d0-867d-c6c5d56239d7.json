@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ccfa758f-b5f9-44d0-867d-c6c5d56239d7",
+  "path": "pptx",
+  "path_key": "pptx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

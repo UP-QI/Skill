@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2a6902e-07de-42af-b794-a341ab99ce9a",
+  "path": "cli-hub-meta-skill",
+  "path_key": "cli-hub-meta-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

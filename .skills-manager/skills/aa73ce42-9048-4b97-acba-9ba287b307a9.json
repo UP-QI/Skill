@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa73ce42-9048-4b97-acba-9ba287b307a9",
+  "path": "obsidian-headless",
+  "path_key": "obsidian-headless",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

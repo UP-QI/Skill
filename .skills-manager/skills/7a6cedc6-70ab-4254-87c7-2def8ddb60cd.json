@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a6cedc6-70ab-4254-87c7-2def8ddb60cd",
+  "path": "fanko-academic-humanizer-zh",
+  "path_key": "fanko-academic-humanizer-zh",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
