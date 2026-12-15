@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c9ab05a-f42d-4b0a-a3d3-592f05b562f5",
+  "path": "baoyu-infographic",
+  "path_key": "baoyu-infographic",
+  "enabled": true,
+  "tags": [
+    "08-图表与可视化",
+    "功能-绘图"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

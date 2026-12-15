@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b4a9e00-0779-4456-975f-fea2f493b630",
+  "path": "journal-recommender",
+  "path_key": "journal-recommender",
+  "enabled": true,
+  "tags": [
+    "10-投稿审稿与返修",
+    "功能-投稿"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

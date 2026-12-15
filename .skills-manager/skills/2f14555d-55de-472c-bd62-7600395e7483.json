@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f14555d-55de-472c-bd62-7600395e7483",
+  "path": "research-writing",
+  "path_key": "research-writing",
+  "enabled": true,
+  "tags": [
+    "07-写作与润色",
+    "功能-写作"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

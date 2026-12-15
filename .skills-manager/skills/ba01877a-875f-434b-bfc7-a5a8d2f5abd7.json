@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba01877a-875f-434b-bfc7-a5a8d2f5abd7",
+  "path": "nature-ref-verifier",
+  "path_key": "nature-ref-verifier",
+  "enabled": true,
+  "tags": [
+    "03-文献检索与获取",
+    "功能-引用"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

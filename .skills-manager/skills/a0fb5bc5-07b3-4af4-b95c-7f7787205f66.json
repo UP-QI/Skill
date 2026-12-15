@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "a0fb5bc5-07b3-4af4-b95c-7f7787205f66",
+  "path": "umap-learn",
+  "path_key": "umap-learn",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-建模"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

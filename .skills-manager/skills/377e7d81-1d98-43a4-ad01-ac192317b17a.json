@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "377e7d81-1d98-43a4-ad01-ac192317b17a",
+  "path": "research-method",
+  "path_key": "research-method",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-实验设计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

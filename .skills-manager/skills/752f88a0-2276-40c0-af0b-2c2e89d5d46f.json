@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "752f88a0-2276-40c0-af0b-2c2e89d5d46f",
+  "path": "torch-geometric",
+  "path_key": "torch-geometric",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-建模"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

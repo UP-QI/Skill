@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "b844bdf2-6f0c-40ec-95f0-29b7aab0ec8a",
+  "path": "cantera",
+  "path_key": "cantera",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-仿真"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a617d66-73d5-448e-a79b-fbe921288b1f",
+  "path": "nature-paper2word",
+  "path_key": "nature-paper2word",
+  "enabled": true,
+  "tags": [
+    "07-写作与润色",
+    "功能-写作"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

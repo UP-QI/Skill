@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "9a11362a-da89-46a9-a453-1f6fb14fdd64",
+  "path": "research-ppt",
+  "path_key": "research-ppt",
+  "enabled": true,
+  "tags": [
+    "09-汇报演示",
+    "功能-演示"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

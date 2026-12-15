@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b3022bb-979b-4e11-9c35-4ec429a5f5a8",
+  "path": "statsmodels",
+  "path_key": "statsmodels",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-统计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

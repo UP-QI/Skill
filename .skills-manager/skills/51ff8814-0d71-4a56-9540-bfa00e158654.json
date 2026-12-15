@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "51ff8814-0d71-4a56-9540-bfa00e158654",
+  "path": "baoyu-image-gen",
+  "path_key": "baoyu-image-gen",
+  "enabled": true,
+  "tags": [
+    "08-图表与可视化",
+    "功能-绘图"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

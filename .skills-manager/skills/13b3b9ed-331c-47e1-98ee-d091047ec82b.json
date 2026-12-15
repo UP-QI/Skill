@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "13b3b9ed-331c-47e1-98ee-d091047ec82b",
+  "path": "paper-topic",
+  "path_key": "paper-topic",
+  "enabled": true,
+  "tags": [
+    "02-选题与立项",
+    "功能-选题"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

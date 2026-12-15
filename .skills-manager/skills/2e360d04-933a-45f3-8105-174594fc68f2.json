@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e360d04-933a-45f3-8105-174594fc68f2",
+  "path": "transformers",
+  "path_key": "transformers",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-建模"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

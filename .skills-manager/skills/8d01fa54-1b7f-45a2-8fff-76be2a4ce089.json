@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d01fa54-1b7f-45a2-8fff-76be2a4ce089",
+  "path": "baoyu-cover-image",
+  "path_key": "baoyu-cover-image",
+  "enabled": true,
+  "tags": [
+    "08-图表与可视化",
+    "功能-绘图"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

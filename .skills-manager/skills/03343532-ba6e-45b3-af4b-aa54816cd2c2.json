@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "03343532-ba6e-45b3-af4b-aa54816cd2c2",
+  "path": "scikit-learn",
+  "path_key": "scikit-learn",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-建模"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

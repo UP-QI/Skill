@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "48e94856-e4d1-4a6c-808b-362876855b43",
+  "path": "paper-response-to-reviewers",
+  "path_key": "paper-response-to-reviewers",
+  "enabled": true,
+  "tags": [
+    "10-投稿审稿与返修",
+    "功能-投稿"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

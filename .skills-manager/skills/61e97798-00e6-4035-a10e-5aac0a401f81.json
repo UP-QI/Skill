@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "61e97798-00e6-4035-a10e-5aac0a401f81",
+  "path": "statistical-power",
+  "path_key": "statistical-power",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-实验设计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

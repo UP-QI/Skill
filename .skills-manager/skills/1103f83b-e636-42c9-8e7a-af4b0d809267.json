@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "1103f83b-e636-42c9-8e7a-af4b0d809267",
+  "path": "paper-import",
+  "path_key": "paper-import",
+  "enabled": true,
+  "tags": [
+    "03-文献检索与获取",
+    "功能-引用"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

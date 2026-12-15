@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1d85ae0-d5f1-49ff-900f-d6b45822c6e3",
+  "path": "nature-social-science",
+  "path_key": "nature-social-science",
+  "enabled": true,
+  "tags": [
+    "02-选题与立项",
+    "功能-选题"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

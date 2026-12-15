@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "23f951a5-c6ed-4b2a-ae90-f6f4a8d6a63a",
+  "path": "nature-paper-to-patent",
+  "path_key": "nature-paper-to-patent",
+  "enabled": true,
+  "tags": [
+    "10-投稿审稿与返修",
+    "功能-投稿"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

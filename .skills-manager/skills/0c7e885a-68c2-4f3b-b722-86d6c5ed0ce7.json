@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "0c7e885a-68c2-4f3b-b722-86d6c5ed0ce7",
+  "path": "uncertainty-and-units",
+  "path_key": "uncertainty-and-units",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-实验设计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

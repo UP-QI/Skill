@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "dce60524-840c-4236-bea8-fb84f1a80e4e",
+  "path": "pycalphad",
+  "path_key": "pycalphad",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-仿真"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

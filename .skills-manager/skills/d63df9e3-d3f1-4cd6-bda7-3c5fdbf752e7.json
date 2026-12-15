@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "d63df9e3-d3f1-4cd6-bda7-3c5fdbf752e7",
+  "path": "shap",
+  "path_key": "shap",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-建模"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

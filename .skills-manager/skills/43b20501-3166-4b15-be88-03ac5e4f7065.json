@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "43b20501-3166-4b15-be88-03ac5e4f7065",
+  "path": "markdown-mermaid-writing",
+  "path_key": "markdown-mermaid-writing",
+  "enabled": true,
+  "tags": [
+    "07-写作与润色",
+    "功能-写作"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

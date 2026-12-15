@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "762c99a5-b9c6-4312-94f5-8ffe52fd237c",
+  "path": "pymatgen",
+  "path_key": "pymatgen",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-仿真"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

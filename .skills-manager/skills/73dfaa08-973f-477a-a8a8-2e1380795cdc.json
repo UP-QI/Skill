@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "73dfaa08-973f-477a-a8a8-2e1380795cdc",
+  "path": "paper-method",
+  "path_key": "paper-method",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-实验设计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

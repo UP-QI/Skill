@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f79d4fb-f46c-4f2a-885d-93a795bb1f37",
+  "path": "analytical-method-validation",
+  "path_key": "analytical-method-validation",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-实验设计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0780b1c-f71c-449d-a8ca-eef599a2903e",
+  "path": "nature-response",
+  "path_key": "nature-response",
+  "enabled": true,
+  "tags": [
+    "10-投稿审稿与返修",
+    "功能-投稿"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

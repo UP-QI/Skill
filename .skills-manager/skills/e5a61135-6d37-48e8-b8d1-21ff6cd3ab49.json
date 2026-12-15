@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5a61135-6d37-48e8-b8d1-21ff6cd3ab49",
+  "path": "paper-disclose",
+  "path_key": "paper-disclose",
+  "enabled": true,
+  "tags": [
+    "10-投稿审稿与返修",
+    "功能-投稿"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

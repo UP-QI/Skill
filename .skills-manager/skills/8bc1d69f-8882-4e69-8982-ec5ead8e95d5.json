@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "8bc1d69f-8882-4e69-8982-ec5ead8e95d5",
+  "path": "citation-management",
+  "path_key": "citation-management",
+  "enabled": true,
+  "tags": [
+    "03-文献检索与获取",
+    "功能-引用"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

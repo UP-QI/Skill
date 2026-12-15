@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "2118c06b-7a46-4249-8e8c-fef6b7ee7c01",
+  "path": "researchwrite",
+  "path_key": "researchwrite",
+  "enabled": true,
+  "tags": [
+    "02-选题与立项",
+    "功能-选题"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

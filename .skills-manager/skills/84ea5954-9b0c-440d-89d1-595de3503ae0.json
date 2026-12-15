@@ -4,7 +4,10 @@
   "path": "buddy-gas-station",
   "path_key": "buddy-gas-station",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "99-通用工具与知识管理",
+    "功能-工具"
+  ],
   "source": {
     "type": "local",
     "ref": null,

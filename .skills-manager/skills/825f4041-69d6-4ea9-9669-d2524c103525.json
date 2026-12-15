@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "825f4041-69d6-4ea9-9669-d2524c103525",
+  "path": "arbor",
+  "path_key": "arbor",
+  "enabled": true,
+  "tags": [
+    "02-选题与立项",
+    "功能-选题"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

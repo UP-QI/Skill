@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "14cd1db8-e45a-4e7c-b3f9-02bd0cd57545",
+  "path": "zarr-python",
+  "path_key": "zarr-python",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-数据处理"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

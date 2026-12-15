@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "98b03ca0-edef-4f99-90eb-72236a598357",
+  "path": "pymoo",
+  "path_key": "pymoo",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-仿真"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

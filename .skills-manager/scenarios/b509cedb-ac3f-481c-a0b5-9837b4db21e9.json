@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "b509cedb-ac3f-481c-a0b5-9837b4db21e9",
+  "name": "10-投稿审稿与返修",
+  "description": "送出去：选刊、投稿材料、模拟审稿、回复意见与引用核验",
+  "icon": null,
+  "sort_order": 999
+}

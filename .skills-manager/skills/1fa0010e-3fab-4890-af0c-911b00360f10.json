@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "1fa0010e-3fab-4890-af0c-911b00360f10",
+  "path": "paper-cover-letter",
+  "path_key": "paper-cover-letter",
+  "enabled": true,
+  "tags": [
+    "10-投稿审稿与返修",
+    "功能-投稿"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

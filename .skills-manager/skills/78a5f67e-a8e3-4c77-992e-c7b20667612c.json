@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "78a5f67e-a8e3-4c77-992e-c7b20667612c",
+  "path": "open-notebook",
+  "path_key": "open-notebook",
+  "enabled": true,
+  "tags": [
+    "04-精读与文献分析",
+    "功能-知识管理"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "4297e52d-914e-4615-a253-1f064eaaf420",
+  "path": "nature-paper-xray",
+  "path_key": "nature-paper-xray",
+  "enabled": true,
+  "tags": [
+    "04-精读与文献分析",
+    "功能-阅读"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

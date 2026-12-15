@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "c61db638-19c5-40bb-b2c7-0caddda61152",
+  "path": "research-grants",
+  "path_key": "research-grants",
+  "enabled": true,
+  "tags": [
+    "02-选题与立项",
+    "功能-选题"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

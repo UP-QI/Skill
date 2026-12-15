@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b39cecd-4d19-4dd7-bf3a-ecca65c1be0c",
+  "path": "idea-novelty-auditor",
+  "path_key": "idea-novelty-auditor",
+  "enabled": true,
+  "tags": [
+    "02-选题与立项",
+    "功能-选题"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

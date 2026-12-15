@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "5dfd77e0-5a48-44c5-8dca-6d13275ef2ca",
+  "path": "nature-paper-card",
+  "path_key": "nature-paper-card",
+  "enabled": true,
+  "tags": [
+    "04-精读与文献分析",
+    "功能-阅读"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "39fdbd56-11e0-4918-9ef7-17a62376b290",
+  "path": "read-paper-to-notes",
+  "path_key": "read-paper-to-notes",
+  "enabled": true,
+  "tags": [
+    "04-精读与文献分析",
+    "功能-阅读"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

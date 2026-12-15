@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9dc340a-599b-429b-838d-1332fae81d83",
+  "path": "matlab",
+  "path_key": "matlab",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-建模"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

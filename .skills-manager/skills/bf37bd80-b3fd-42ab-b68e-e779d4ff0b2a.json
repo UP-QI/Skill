@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf37bd80-b3fd-42ab-b68e-e779d4ff0b2a",
+  "path": "consciousness-council",
+  "path_key": "consciousness-council",
+  "enabled": true,
+  "tags": [
+    "02-选题与立项",
+    "功能-选题"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "f3d449f0-e032-4dc2-8390-2a519542dc69",
+  "name": "01-入门与项目初始化",
+  "description": "刚开始：认识工具链、检查环境、初始化研究项目目录",
+  "icon": null,
+  "sort_order": 999
+}

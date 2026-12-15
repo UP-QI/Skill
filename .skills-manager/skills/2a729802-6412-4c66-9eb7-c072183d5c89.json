@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a729802-6412-4c66-9eb7-c072183d5c89",
+  "path": "paper-figure",
+  "path_key": "paper-figure",
+  "enabled": true,
+  "tags": [
+    "08-图表与可视化",
+    "功能-绘图"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

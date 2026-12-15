@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f359fb2-a8ae-497b-859c-47ff724d5cbc",
+  "path": "baoyu-translate",
+  "path_key": "baoyu-translate",
+  "enabled": true,
+  "tags": [
+    "07-写作与润色",
+    "功能-翻译"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

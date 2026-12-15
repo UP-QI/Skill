@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "ecebe34e-828a-4377-babc-3a2a0f85979d",
+  "path": "paper-daily",
+  "path_key": "paper-daily",
+  "enabled": true,
+  "tags": [
+    "03-文献检索与获取",
+    "功能-检索"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

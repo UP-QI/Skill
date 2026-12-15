@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3b3a5e0-51d1-402a-90dc-3759511fdeed",
+  "path": "scientific-brainstorming",
+  "path_key": "scientific-brainstorming",
+  "enabled": true,
+  "tags": [
+    "02-选题与立项",
+    "功能-选题"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

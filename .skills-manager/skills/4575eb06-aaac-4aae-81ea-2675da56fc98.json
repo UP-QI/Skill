@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "4575eb06-aaac-4aae-81ea-2675da56fc98",
+  "path": "lab-hardware-cad",
+  "path_key": "lab-hardware-cad",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-实验设计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

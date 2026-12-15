@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e584016-67fe-445f-a97a-75ec2fd415b3",
+  "path": "markitdown",
+  "path_key": "markitdown",
+  "enabled": true,
+  "tags": [
+    "04-精读与文献分析",
+    "功能-阅读"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

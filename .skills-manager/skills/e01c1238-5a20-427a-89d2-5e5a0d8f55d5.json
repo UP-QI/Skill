@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "e01c1238-5a20-427a-89d2-5e5a0d8f55d5",
+  "path": "baoyu-slide-deck",
+  "path_key": "baoyu-slide-deck",
+  "enabled": true,
+  "tags": [
+    "09-汇报演示",
+    "功能-演示"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

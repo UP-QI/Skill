@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "483485ea-07ae-4c2d-999a-7c24efbaa5e4",
+  "path": "paper-search",
+  "path_key": "paper-search",
+  "enabled": true,
+  "tags": [
+    "03-文献检索与获取",
+    "功能-检索"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

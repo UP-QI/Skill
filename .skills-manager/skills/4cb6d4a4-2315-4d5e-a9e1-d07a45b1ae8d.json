@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "4cb6d4a4-2315-4d5e-a9e1-d07a45b1ae8d",
+  "path": "scientific-critical-thinking",
+  "path_key": "scientific-critical-thinking",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-实验设计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "b899ae8b-a827-4b55-99c4-1e92bd69b5b1",
+  "path": "what-if-oracle",
+  "path_key": "what-if-oracle",
+  "enabled": true,
+  "tags": [
+    "02-选题与立项",
+    "功能-选题"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

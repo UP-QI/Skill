@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d1798ed-7469-4d6f-b137-0a92323ceb61",
+  "path": "baoyu-diagram",
+  "path_key": "baoyu-diagram",
+  "enabled": true,
+  "tags": [
+    "08-图表与可视化",
+    "功能-绘图"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

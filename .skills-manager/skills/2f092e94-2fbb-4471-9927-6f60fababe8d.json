@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f092e94-2fbb-4471-9927-6f60fababe8d",
+  "path": "nature-paper-trans",
+  "path_key": "nature-paper-trans",
+  "enabled": true,
+  "tags": [
+    "04-精读与文献分析",
+    "功能-翻译"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

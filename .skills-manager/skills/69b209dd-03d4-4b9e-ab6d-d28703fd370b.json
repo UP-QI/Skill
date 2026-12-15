@@ -4,7 +4,10 @@
   "path": "defuddle",
   "path_key": "defuddle",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "04-精读与文献分析",
+    "功能-阅读"
+  ],
   "source": {
     "type": "local",
     "ref": null,

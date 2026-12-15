@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "456b47d8-d4f3-4b84-ba53-03813c35112c",
+  "path": "liteparse",
+  "path_key": "liteparse",
+  "enabled": true,
+  "tags": [
+    "04-精读与文献分析",
+    "功能-阅读"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

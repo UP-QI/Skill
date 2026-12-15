@@ -4,7 +4,10 @@
   "path": "pptx",
   "path_key": "pptx",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "09-汇报演示",
+    "功能-演示"
+  ],
   "source": {
     "type": "local",
     "ref": null,

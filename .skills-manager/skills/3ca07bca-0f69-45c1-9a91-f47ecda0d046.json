@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ca07bca-0f69-45c1-9a91-f47ecda0d046",
+  "path": "pytorch-lightning",
+  "path_key": "pytorch-lightning",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-建模"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

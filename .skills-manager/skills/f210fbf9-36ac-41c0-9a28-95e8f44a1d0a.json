@@ -4,7 +4,10 @@
   "path": "multi-search-engine",
   "path_key": "multi-search-engine",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "03-文献检索与获取",
+    "功能-检索"
+  ],
   "source": {
     "type": "local",
     "ref": null,

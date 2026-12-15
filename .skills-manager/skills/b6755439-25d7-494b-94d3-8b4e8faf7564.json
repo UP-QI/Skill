@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6755439-25d7-494b-94d3-8b4e8faf7564",
+  "path": "database-lookup",
+  "path_key": "database-lookup",
+  "enabled": true,
+  "tags": [
+    "03-文献检索与获取",
+    "功能-检索"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

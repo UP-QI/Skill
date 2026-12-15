@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "88d9ec2a-c6fc-49e0-8133-fc5895667de8",
+  "path": "paper-verify",
+  "path_key": "paper-verify",
+  "enabled": true,
+  "tags": [
+    "10-投稿审稿与返修",
+    "功能-投稿"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

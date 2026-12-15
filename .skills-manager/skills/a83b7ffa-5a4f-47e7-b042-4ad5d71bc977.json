@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "a83b7ffa-5a4f-47e7-b042-4ad5d71bc977",
+  "path": "seaborn",
+  "path_key": "seaborn",
+  "enabled": true,
+  "tags": [
+    "08-图表与可视化",
+    "功能-绘图"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

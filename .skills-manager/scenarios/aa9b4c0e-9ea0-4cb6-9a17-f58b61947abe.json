@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "aa9b4c0e-9ea0-4cb6-9a17-f58b61947abe",
+  "name": "99-通用工具与知识管理",
+  "description": "跨阶段底座：Obsidian、Markdown、网页抓取、技能与环境管理",
+  "icon": null,
+  "sort_order": 999
+}

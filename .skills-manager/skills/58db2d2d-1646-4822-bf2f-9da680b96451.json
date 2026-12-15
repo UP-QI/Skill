@@ -4,7 +4,10 @@
   "path": "obsidian-markdown",
   "path_key": "obsidian-markdown",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "99-通用工具与知识管理",
+    "功能-知识管理"
+  ],
   "source": {
     "type": "local",
     "ref": null,

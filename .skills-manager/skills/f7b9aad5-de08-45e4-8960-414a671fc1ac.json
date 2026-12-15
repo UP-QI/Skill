@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7b9aad5-de08-45e4-8960-414a671fc1ac",
+  "path": "hypothesis-generation",
+  "path_key": "hypothesis-generation",
+  "enabled": true,
+  "tags": [
+    "02-选题与立项",
+    "功能-选题"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

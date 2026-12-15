@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "9deffa5c-96d1-4956-b65e-f536bf68d359",
+  "path": "nature-data",
+  "path_key": "nature-data",
+  "enabled": true,
+  "tags": [
+    "10-投稿审稿与返修",
+    "功能-投稿"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ea4fcba-633e-4eb5-abca-b941aad51551",
+  "path": "baoyu-url-to-markdown",
+  "path_key": "baoyu-url-to-markdown",
+  "enabled": true,
+  "tags": [
+    "04-精读与文献分析",
+    "功能-阅读"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

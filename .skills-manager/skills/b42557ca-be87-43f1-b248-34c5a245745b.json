@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "b42557ca-be87-43f1-b248-34c5a245745b",
+  "path": "fluidsim",
+  "path_key": "fluidsim",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-仿真"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

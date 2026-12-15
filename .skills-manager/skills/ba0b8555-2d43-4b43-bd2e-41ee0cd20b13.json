@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba0b8555-2d43-4b43-bd2e-41ee0cd20b13",
+  "path": "baoyu-article-illustrator",
+  "path_key": "baoyu-article-illustrator",
+  "enabled": true,
+  "tags": [
+    "08-图表与可视化",
+    "功能-绘图"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

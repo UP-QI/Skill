@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7b3ece0-58f8-4f2f-92c3-c2423a165fd0",
+  "path": "simpy",
+  "path_key": "simpy",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-仿真"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

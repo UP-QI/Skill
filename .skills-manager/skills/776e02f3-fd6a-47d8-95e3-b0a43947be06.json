@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "776e02f3-fd6a-47d8-95e3-b0a43947be06",
+  "path": "nature-figure",
+  "path_key": "nature-figure",
+  "enabled": true,
+  "tags": [
+    "08-图表与可视化",
+    "功能-绘图"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

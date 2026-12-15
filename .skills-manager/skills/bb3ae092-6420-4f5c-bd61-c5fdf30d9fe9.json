@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "bb3ae092-6420-4f5c-bd61-c5fdf30d9fe9",
+  "path": "paper-revise",
+  "path_key": "paper-revise",
+  "enabled": true,
+  "tags": [
+    "07-写作与润色",
+    "功能-写作"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

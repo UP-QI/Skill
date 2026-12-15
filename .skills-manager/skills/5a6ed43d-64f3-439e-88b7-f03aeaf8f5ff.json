@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a6ed43d-64f3-439e-88b7-f03aeaf8f5ff",
+  "path": "networkx",
+  "path_key": "networkx",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-建模"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

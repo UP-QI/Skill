@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "fca8aed0-a21d-4255-a54e-1c876ebd2bd3",
+  "path": "sympy",
+  "path_key": "sympy",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-建模"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

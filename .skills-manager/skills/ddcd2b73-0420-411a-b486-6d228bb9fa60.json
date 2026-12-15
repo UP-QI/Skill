@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "ddcd2b73-0420-411a-b486-6d228bb9fa60",
+  "path": "get-available-resources",
+  "path_key": "get-available-resources",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-工具"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "af6aae2c-aa2d-43ff-b86f-6a05a47f7a25",
+  "path": "scikit-survival",
+  "path_key": "scikit-survival",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-统计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

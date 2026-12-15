@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b1b0deb-0de2-4ce2-aba2-361dab132d9a",
+  "path": "statistical-analysis",
+  "path_key": "statistical-analysis",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-统计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

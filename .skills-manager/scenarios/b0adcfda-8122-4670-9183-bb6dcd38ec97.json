@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "b0adcfda-8122-4670-9183-bb6dcd38ec97",
+  "name": "06-数据分析与统计",
+  "description": "出结果：统计检验、建模、大规模数据处理与机器学习",
+  "icon": null,
+  "sort_order": 999
+}

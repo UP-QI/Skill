@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "40281a27-aa3a-4241-8f0b-f36c2cb1b27c",
+  "path": "nature-shared",
+  "path_key": "nature-shared",
+  "enabled": true,
+  "tags": [
+    "99-通用工具与知识管理",
+    "功能-工具"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

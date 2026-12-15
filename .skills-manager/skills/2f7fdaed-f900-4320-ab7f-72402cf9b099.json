@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f7fdaed-f900-4320-ab7f-72402cf9b099",
+  "path": "paper-outline",
+  "path_key": "paper-outline",
+  "enabled": true,
+  "tags": [
+    "07-写作与润色",
+    "功能-写作"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

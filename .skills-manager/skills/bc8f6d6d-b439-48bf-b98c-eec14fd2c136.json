@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc8f6d6d-b439-48bf-b98c-eec14fd2c136",
+  "path": "fictiv",
+  "path_key": "fictiv",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-工具"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

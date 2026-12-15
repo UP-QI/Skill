@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "0c9bdb33-3452-4b06-b084-6ed75118f46e",
+  "path": "guizang-ppt-skill",
+  "path_key": "guizang-ppt-skill",
+  "enabled": true,
+  "tags": [
+    "09-汇报演示",
+    "功能-演示"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "5be0c029-bcbd-45dd-a063-d851e9bade97",
+  "path": "nature-downloader",
+  "path_key": "nature-downloader",
+  "enabled": true,
+  "tags": [
+    "03-文献检索与获取",
+    "功能-检索"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

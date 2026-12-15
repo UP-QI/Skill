@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "898361b5-52ae-4605-9ee0-f5c5d30b7437",
+  "path": "venue-templates",
+  "path_key": "venue-templates",
+  "enabled": true,
+  "tags": [
+    "07-写作与润色",
+    "功能-写作"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

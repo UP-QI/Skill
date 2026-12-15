@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5c33810-66ca-48ed-a4b0-c9f2b1c821dd",
+  "path": "datalad",
+  "path_key": "datalad",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-数据处理"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

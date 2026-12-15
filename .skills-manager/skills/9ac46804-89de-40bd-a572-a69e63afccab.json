@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ac46804-89de-40bd-a572-a69e63afccab",
+  "path": "experimental-design",
+  "path_key": "experimental-design",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-实验设计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

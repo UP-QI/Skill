@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "9946da67-1872-470a-a717-b380f0a5ba7f",
+  "path": "scientific-writing",
+  "path_key": "scientific-writing",
+  "enabled": true,
+  "tags": [
+    "07-写作与润色",
+    "功能-写作"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "08655300-d08f-49ec-8762-5d8e6c8c24df",
+  "path": "research-literature",
+  "path_key": "research-literature",
+  "enabled": true,
+  "tags": [
+    "03-文献检索与获取",
+    "功能-检索"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

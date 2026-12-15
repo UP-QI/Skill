@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "921e7b58-8585-4683-96dc-e199cba09304",
+  "path": "academic-research",
+  "path_key": "academic-research",
+  "enabled": true,
+  "tags": [
+    "01-入门与项目初始化",
+    "功能-导航"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

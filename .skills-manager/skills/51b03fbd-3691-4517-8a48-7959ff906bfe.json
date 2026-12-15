@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "51b03fbd-3691-4517-8a48-7959ff906bfe",
+  "path": "paper-logic",
+  "path_key": "paper-logic",
+  "enabled": true,
+  "tags": [
+    "07-写作与润色",
+    "功能-写作"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

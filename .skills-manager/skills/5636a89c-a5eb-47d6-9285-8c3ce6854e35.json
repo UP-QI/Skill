@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "5636a89c-a5eb-47d6-9285-8c3ce6854e35",
+  "path": "iso-standards-readiness",
+  "path_key": "iso-standards-readiness",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-实验设计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

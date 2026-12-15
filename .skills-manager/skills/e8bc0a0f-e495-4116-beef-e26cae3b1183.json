@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8bc0a0f-e495-4116-beef-e26cae3b1183",
+  "path": "nature-reviewer",
+  "path_key": "nature-reviewer",
+  "enabled": true,
+  "tags": [
+    "10-投稿审稿与返修",
+    "功能-审稿"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

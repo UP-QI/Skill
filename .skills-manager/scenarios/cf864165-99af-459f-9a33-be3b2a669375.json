@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "cf864165-99af-459f-9a33-be3b2a669375",
+  "name": "03-文献检索与获取",
+  "description": "找资料：中英文检索、全文获取、题录导入、引用管理",
+  "icon": null,
+  "sort_order": 999
+}

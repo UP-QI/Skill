@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3638b4b-2ca0-4816-a0b9-60f784923d62",
+  "path": "research-argument",
+  "path_key": "research-argument",
+  "enabled": true,
+  "tags": [
+    "02-选题与立项",
+    "功能-选题"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "c833fe07-2cbe-4319-b11d-c14d16568beb",
+  "path": "research-figure",
+  "path_key": "research-figure",
+  "enabled": true,
+  "tags": [
+    "08-图表与可视化",
+    "功能-绘图"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

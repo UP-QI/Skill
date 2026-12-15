@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "f944159b-8c9c-436e-9d33-9608d18221dd",
+  "path": "experiment-section-auditor",
+  "path_key": "experiment-section-auditor",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-实验设计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

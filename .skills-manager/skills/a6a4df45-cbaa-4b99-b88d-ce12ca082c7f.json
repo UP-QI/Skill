@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6a4df45-cbaa-4b99-b88d-ce12ca082c7f",
+  "path": "nature-paper2ppt",
+  "path_key": "nature-paper2ppt",
+  "enabled": true,
+  "tags": [
+    "09-汇报演示",
+    "功能-演示"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "74e593f6-fc24-4d97-8356-31c97dbcd177",
+  "path": "paper-submit",
+  "path_key": "paper-submit",
+  "enabled": true,
+  "tags": [
+    "10-投稿审稿与返修",
+    "功能-投稿"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

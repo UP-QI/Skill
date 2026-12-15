@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "9daebae3-9d1e-4257-905e-fe5559ae1bdc",
+  "path": "pymc",
+  "path_key": "pymc",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-建模"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

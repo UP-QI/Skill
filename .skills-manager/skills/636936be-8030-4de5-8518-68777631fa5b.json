@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "636936be-8030-4de5-8518-68777631fa5b",
+  "path": "baoyu-compress-image",
+  "path_key": "baoyu-compress-image",
+  "enabled": true,
+  "tags": [
+    "08-图表与可视化",
+    "功能-绘图"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9547767-79ce-459a-974b-8c9e5ba6580d",
+  "path": "scientific-visualization",
+  "path_key": "scientific-visualization",
+  "enabled": true,
+  "tags": [
+    "08-图表与可视化",
+    "功能-绘图"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -4,7 +4,10 @@
   "path": "fanko-academic-humanizer-zh",
   "path_key": "fanko-academic-humanizer-zh",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "07-写作与润色",
+    "功能-写作"
+  ],
   "source": {
     "type": "local",
     "ref": null,

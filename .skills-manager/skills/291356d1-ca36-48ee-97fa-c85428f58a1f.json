@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "291356d1-ca36-48ee-97fa-c85428f58a1f",
+  "path": "nature-experiment-log",
+  "path_key": "nature-experiment-log",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-实验设计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a9c7008-948b-4d31-92e7-720c27d95ad0",
+  "path": "nature-statistics",
+  "path_key": "nature-statistics",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-统计"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

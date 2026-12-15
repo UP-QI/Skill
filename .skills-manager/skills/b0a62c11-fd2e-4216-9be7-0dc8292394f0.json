@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0a62c11-fd2e-4216-9be7-0dc8292394f0",
+  "path": "baoyu-format-markdown",
+  "path_key": "baoyu-format-markdown",
+  "enabled": true,
+  "tags": [
+    "07-写作与润色",
+    "功能-写作"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "30a038df-1bb5-4335-9f94-7c34f1f72778",
+  "path": "modal",
+  "path_key": "modal",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-数据处理"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "4b3e1495-70b6-4703-8b5c-27349e3fa4eb",
+  "path": "paper-argument-reconstructor",
+  "path_key": "paper-argument-reconstructor",
+  "enabled": true,
+  "tags": [
+    "07-写作与润色",
+    "功能-写作"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

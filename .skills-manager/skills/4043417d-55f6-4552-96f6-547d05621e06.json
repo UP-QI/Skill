@@ -4,7 +4,10 @@
   "path": "manage-skills",
   "path_key": "manage-skills",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "99-通用工具与知识管理",
+    "功能-工具"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/xingkongliang/skills-manager/tree/main/skills/manage-skills",

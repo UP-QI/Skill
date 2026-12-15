@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "1dced655-56d5-47a4-b587-b0c7a840a9d9",
+  "path": "generate-image",
+  "path_key": "generate-image",
+  "enabled": true,
+  "tags": [
+    "08-图表与可视化",
+    "功能-绘图"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

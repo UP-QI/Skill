@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "d26deec9-0c54-4d8a-afa7-f7beec5ea29a",
+  "path": "nature-writing",
+  "path_key": "nature-writing",
+  "enabled": true,
+  "tags": [
+    "07-写作与润色",
+    "功能-写作"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

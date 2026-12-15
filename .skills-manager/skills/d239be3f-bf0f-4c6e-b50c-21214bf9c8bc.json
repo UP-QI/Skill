@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "d239be3f-bf0f-4c6e-b50c-21214bf9c8bc",
+  "path": "exploratory-data-analysis",
+  "path_key": "exploratory-data-analysis",
+  "enabled": true,
+  "tags": [
+    "06-数据分析与统计",
+    "功能-数据处理"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

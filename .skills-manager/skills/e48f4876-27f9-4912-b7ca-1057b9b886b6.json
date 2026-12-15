@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "e48f4876-27f9-4912-b7ca-1057b9b886b6",
+  "path": "paper-abstract",
+  "path_key": "paper-abstract",
+  "enabled": true,
+  "tags": [
+    "07-写作与润色",
+    "功能-写作"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

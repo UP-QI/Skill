@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c0be84a-d8a7-4281-a615-4e5266b929c4",
+  "path": "paper-help",
+  "path_key": "paper-help",
+  "enabled": true,
+  "tags": [
+    "01-入门与项目初始化",
+    "功能-导航"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

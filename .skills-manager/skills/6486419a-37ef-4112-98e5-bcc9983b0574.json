@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "6486419a-37ef-4112-98e5-bcc9983b0574",
+  "path": "pybamm",
+  "path_key": "pybamm",
+  "enabled": true,
+  "tags": [
+    "05-研究设计与实验",
+    "功能-仿真"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
