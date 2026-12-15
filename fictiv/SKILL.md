@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: fictiv
-description: Operates Fictiv (app.fictiv.com), the on-demand manufacturing platform, end to end in the user's browser. Covers uploading CAD parts, configuring process, material, finish, threads, tolerances and inspections, getting instant or manual quotes, reading and fixing DFM feedback, choosing lead time and region, checking out and paying (card or PO), tracking orders, reordering, and troubleshooting. Applies when the user mentions Fictiv, wants a part CNC machined, 3D printed, sheet-metal fabricated, urethane cast, injection or compression molded, or die cast through an online service, asks to "get a quote" or "order parts" for a STEP/SLDPRT/STL file, wants to check a Fictiv quote or order status, or has a problem with a Fictiv upload, DFM warning, price or checkout. Also applies when the user wants custom parts manufactured and has a Fictiv account, even if Fictiv is not named.
+description: "【科研】在浏览器中端到端操作 Fictiv（app.fictiv.com）按需制造平台：上传 CAD 零件、配置工艺、材料、表面处理、螺纹、公差和检测，获取即时或人工报价，读取并修正 DFM 反馈，选择交期和地区，下单支付（信用卡或采购单），跟踪订单、返单和排查问题。用户提到 Fictiv，想通过在线服务做 CNC 加工、3D 打印、钣金、聚氨酯浇注、注塑或压铸，要求对 STEP/SLDPRT/STL 文件报价或下单，查询报价或订单状态，或遇到上传、DFM 警告、价格和结算问题时使用。用户有 Fictiv 账号且想定制零件、即使没提平台名也适用。"
+
 license: MIT
 compatibility: Needs network access, a browser-automation tool, and the user's logged-in Fictiv account at app.fictiv.com. The optional DOM helpers need browser JavaScript execution; the local CAD pre-flight script needs Python 3.10+ (standard library only).
 metadata:

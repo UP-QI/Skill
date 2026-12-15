@@ -1,6 +1,7 @@
 ---
 name: web-access
-description: 用本机已登录浏览器查网页、操作需登录站点（知网/万方等）。用户说查文献、打开网页、浏览器操作时用。
+description: "【科研】用本机已登录浏览器查网页、操作需登录站点（知网/万方等）。用户说查文献、打开网页、浏览器操作时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

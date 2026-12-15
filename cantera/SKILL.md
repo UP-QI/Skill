@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: cantera
-description: Runs Cantera homogeneous chemical reactors and evaluates ignition delay with mechanism provenance, conservation checks, and numerical refinement. Use for combustion kinetics, closed adiabatic ideal-gas constant-volume or constant-pressure ignition, temperature histories, or mechanism-specific ignition-delay comparisons.
+description: "【科研】运行 Cantera 均相化学反应器并评估着火延迟，带反应机理来源记录、守恒检查和数值细化。适用于燃烧动力学、定容或定压绝热理想气体着火、温度历程，以及不同反应机理的着火延迟对比。"
+
 license: MIT
 compatibility: Requires Python 3.12-3.14, Cantera 3.2.0, and NumPy. Installation needs network access; simulations run locally without credentials. Custom mechanisms must be available as Cantera YAML files.
 metadata:

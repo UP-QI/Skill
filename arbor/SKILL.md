@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: arbor
-description: Applies Arbor Hypothesis Tree Refinement to research artifacts with repeatable evaluators, including model training, agent harnesses, data synthesis and benchmark optimization. Uses persistent hypotheses, isolated experiments, evidence propagation and held-out candidate comparison for multi-experiment research runs. Includes a standard-library state manager and guidance for the RUC-NLPIR Arbor CLI.
+description: "【科研】把 Arbor 假设树精炼法用于模型训练、智能体测试框架、数据合成和基准优化等研究产物：持久化假设、隔离实验、传播证据、对比留出候选，支持多实验研究运行，附带标准库状态管理器和 Arbor CLI 使用指引。"
+
 allowed-tools: Read Write Edit Bash Agent
 license: MIT license
 compatibility: Requires Python 3.10+ for the bundled state manager and Git for experiment worktrees. The optional arbor-agent CLI needs a separate installation; autonomous model calls need provider credentials and network access.

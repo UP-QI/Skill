@@ -1,6 +1,7 @@
 ---
 name: nature-response
-description: 写审稿意见回复、返修信、marked-manuscript 与 LaTeX 修订包。用户说写 response、返修说明时用。
+description: "【科研】写审稿意见回复、返修信、marked-manuscript 与 LaTeX 修订包。用户说写 response、返修说明时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

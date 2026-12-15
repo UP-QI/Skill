@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: baoyu-url-to-markdown
-description: Fetch any URL and convert to markdown using baoyu-fetch CLI (Chrome CDP with site-specific adapters). Built-in adapters for X/Twitter, YouTube transcripts, Hacker News threads, and generic pages via Defuddle. Handles login/CAPTCHA via interaction wait modes. Use when user wants to save a webpage as markdown.
+description: "【科研】用 baoyu-fetch CLI（Chrome CDP 加站点专用适配器）抓取任意网页并转成 Markdown，内置 X/Twitter、YouTube 字幕、Hacker News 帖子和通用页面适配器，可通过交互等待处理登录和验证码。用户想把网页存成 Markdown 时用。"
+
 version: 1.61.0
 metadata:
   openclaw:

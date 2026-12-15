@@ -1,6 +1,7 @@
 ---
 name: paper-argument-reconstructor
-description: 诊断论文论证链：问题驱动的故事线、贡献陈述、结论是否撑得住。用户说逻辑不通、论证有问题时用。
+description: "【科研】诊断论文论证链：问题驱动的故事线、贡献陈述、结论是否撑得住。用户说逻辑不通、论证有问题时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

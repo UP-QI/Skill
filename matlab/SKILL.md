@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: matlab
-description: Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows. Use for arrays, tabular/time data, tests, projects, graphics, MAT files, and explicit Python interoperability.
+description: "【科研】构建、审查、迁移和规划 MATLAB 或 GNU Octave 数值工作流，适用于数组、表格与时间数据、测试、工程、绘图、MAT 文件，以及与 Python 的显式互操作。"
+
 license: MIT
 compatibility: >-
   Documentation is pinned where noted to proprietary MATLAB R2026a and free

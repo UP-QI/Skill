@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: baoyu-compress-image
-description: Compresses images to WebP (default) or PNG with automatic tool selection. Use when user asks to "compress image", "optimize image", "convert to webp", or reduce image file size.
+description: "【科研】自动选择工具把图片压缩成 WebP（默认）或 PNG，减小文件体积。用户说压缩图片、优化图片、转成 webp 或减小图片体积时用。"
+
 version: 1.56.1
 metadata:
   openclaw:

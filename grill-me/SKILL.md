@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: grill-me
-description: Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use when user wants to stress-test a plan, get grilled on their design, or mentions "grill me".
+description: "【科研】围绕一个计划或设计不断追问用户，直到达成共识并厘清决策树的每个分支。用户说要压力测试方案、被拷问设计或提到「grill me」时用。"
+
 description_zh: "深度追问式方案审查：逐层拆解设计决策，直到达成共识"
 description_en: "Relentless interview to stress-test your plan, resolving each decision branch one by one"
 version: 1.0.0

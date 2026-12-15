@@ -1,6 +1,7 @@
 ---
 name: json-canvas
-description: Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsidian. 用户说「画 Obsidian 白板 / Canvas」「生成 .canvas 文件」「节点连线图」时触发。
+description: "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsidian. 用户说「画 Obsidian 白板 / Canvas」「生成 .canvas 文件」「节点连线图」时触发。"
+
 ---
 
 # JSON Canvas Skill

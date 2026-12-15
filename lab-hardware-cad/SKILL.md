@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: lab-hardware-cad
-description: Designs custom laboratory hardware as parametric build123d models and exports fabrication artifacts as STEP, STL, and DXF files - microfluidic chips and molds, optomechanical mounts and breadboard adapters, cuvette and microplate holders, tube racks, animal-behavior rigs, and 3D-printed instrument fixtures. Use when a research task needs a physical part that must mate with standardized labware, an optical table, a cage system, or a printer, CNC, or laser process.
+description: "【科研】用 build123d 参数化模型设计定制实验室硬件，导出 STEP、STL、DXF 加工文件，包括微流控芯片与模具、光机支架和面包板转接件、比色皿和微孔板架、试管架、动物行为装置、3D 打印仪器夹具。当研究任务需要与标准实验耗材、光学平台、笼式系统或打印机、CNC、激光工艺配合的实体零件时用。"
+
 license: MIT
 compatibility: Python 3.11-3.14 with build123d 0.13.0 and matplotlib for snapshots. Geometry commands require build123d; the standards lookup and the interface check run on the standard library alone. Network needed for installation and current vendor drawings; local geometry checks run offline.
 allowed-tools: Read Write Edit Bash Glob Grep

@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: open-notebook
-description: Organizes research with the self-hosted Open Notebook alternative to NotebookLM. Supports source ingestion (PDFs, web pages, audio, video, and Office documents), cited document chat, text and vector search, notes, custom transformations, and multi-speaker podcasts. Use when automating Open Notebook through its REST API or configuring its local or cloud AI providers, including OpenAI, Anthropic, Google, Ollama, Groq, and Mistral.
+description: "【科研】用自托管的 Open Notebook（NotebookLM 替代方案）组织研究，支持来源导入（PDF、网页、音频、视频、Office 文档）、带引用的文档对话、文本与向量检索、笔记、自定义转换和多说话人播客。适用于通过 REST API 自动化操作，或配置本地及云端 AI 提供方（OpenAI、Anthropic、Google、Ollama、Groq、Mistral）。"
+
 license: MIT
 compatibility: Requires a running Open Notebook backend and worker; Python 3.11+ with requests for bundled helpers. Docker Compose is the documented deployment option. Network access to the instance and any configured providers is required.
 metadata:

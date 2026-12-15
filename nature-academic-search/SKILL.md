@@ -1,6 +1,7 @@
 ---
 name: nature-academic-search
-description: 中英文文献检索、引文核对、参考文献管理、严格他引、构建检索式。用户说查文献、找综述时用。
+description: "【科研】中英文文献检索、引文核对、参考文献管理、严格他引、构建检索式。用户说查文献、找综述时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

@@ -1,6 +1,7 @@
 ---
 name: research-literature
-description: 【学术研究·阶段1 文献包】查论文、检索文献、DOI/PMID 查题录、追引用、滚雪球补文献、知网检索、精读翻译论文、整理笔记、写综述、核验参考文献真伪、管理引用格式。用户说找文献、读这篇、翻译文献、写综述、参考文献对不对时用。
+description: "【科研】【学术研究·阶段1 文献包】查论文、检索文献、DOI/PMID 查题录、追引用、滚雪球补文献、知网检索、精读翻译论文、整理笔记、写综述、核验参考文献真伪、管理引用格式。用户说找文献、读这篇、翻译文献、写综述、参考文献对不对时用。"
+
 allowed-tools: Read Bash WebFetch WebSearch
 agent_created: true
 ---

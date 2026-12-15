@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: nature-downloader
-description: Use when a user needs lawful academic full text, CNKI institutional access, English OA retrieval, publisher API access, institutional browser fallback, or supporting information downloads.
+description: "【科研】当用户需要合法获取学术全文、知网机构访问、英文开放获取资源、出版商 API 访问、机构浏览器兜底或补充材料下载时用。"
+
 metadata:
   compatibility: Requires Node.js 22+ and Python 3. CNKI, Web Access, and SI routes additionally require the user's authenticated Chrome session and remote debugging. Uses only lawful OA, publisher API, and user-authorized institutional access.
 ---

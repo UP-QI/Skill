@@ -1,6 +1,7 @@
 ---
 name: scientific-visualization
-description: 做科研图表：Matplotlib/Seaborn/Plotly、多面板布局、不确定度与缺失数据展示。用户说做图、审图时用。
+description: "【科研】做科研图表：Matplotlib/Seaborn/Plotly、多面板布局、不确定度与缺失数据展示。用户说做图、审图时用。"
+
 allowed-tools: Read Write Edit Bash Glob Grep
 ---
 

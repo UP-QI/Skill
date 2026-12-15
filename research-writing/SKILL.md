@@ -1,6 +1,7 @@
 ---
 name: research-writing
-description: 【学术研究·阶段4 写作润色包】写论文正文、逐段写初稿、改正文、润色中英互译、写摘要、全文风格校准、Markdown转LaTeX/Word/PDF、按GB/T7714排版。用户说帮我写论文、改这一段、润色、翻译、写摘要、转成Word时用。
+description: "【科研】【学术研究·阶段4 写作润色包】写论文正文、逐段写初稿、改正文、润色中英互译、写摘要、全文风格校准、Markdown转LaTeX/Word/PDF、按GB/T7714排版。用户说帮我写论文、改这一段、润色、翻译、写摘要、转成Word时用。"
+
 allowed-tools: Read Bash
 agent_created: true
 ---

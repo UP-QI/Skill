@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: peer-review
-description: Prepares evidence-bounded, constructive peer-review drafts and structured manuscript assessments. Supports authorized review of scientific manuscripts, protocols, preprints, or research proposals; reporting-guideline selection; claim–evidence checks; methods, statistics, reproducibility, ethics, figure/table, and citation critique; or revision-response planning.
+description: "【科研】撰写有证据边界、建设性的同行评审草稿和结构化稿件评估，支持在授权范围内评审科研稿件、实验方案、预印本或研究计划，涵盖报告规范选择、主张—证据核查，以及对方法、统计、可复现性、伦理、图表和引文的批评，并规划修改回复。"
+
 license: MIT
 compatibility: Python 3.11+ standard library. Bundled CLIs are deterministic and local-only; they accept bounded JSON, CSV, or Markdown and make no network, model, image, or external-service calls.
 metadata:

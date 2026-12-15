@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: scientific-writing
-description: Drafts, revises, and audits scientific manuscripts or reports with explicit evidence provenance, reporting-guideline coverage, authorship accountability, confidentiality controls, and local consistency checks. Use for manuscript sections, references, declarations, tables, figures, or submission preparation when scientific accuracy and traceability matter.
+description: "【科研】起草、修改和审查科研稿件或报告，明确证据来源、报告规范覆盖、作者责任、保密控制和本地一致性检查。适用于对科学准确性和可追溯性有要求的稿件章节、参考文献、声明、表格、图片或投稿准备。"
+
 license: MIT
 compatibility: Requires Python 3.11+ only for optional dependency-free local CLIs; core guidance is platform-neutral. Bundled tools are offline and require no API keys.
 metadata:

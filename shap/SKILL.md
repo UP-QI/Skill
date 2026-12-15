@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: shap
-description: Explain and audit machine-learning predictions with SHAP. Use for selecting SHAP explainers and maskers, computing and validating feature attributions, handling multi-output explanations, and producing local or global SHAP visualizations.
+description: "【科研】用 SHAP 解释和审查机器学习预测，包括选择 SHAP 解释器和掩码器、计算并验证特征归因、处理多输出解释，以及生成本地或全局 SHAP 可视化。"
+
 license: MIT
 compatibility: Requires Python 3.12+ and uv for SHAP 0.52.0; model-specific libraries are optional.
 allowed-tools: "Read Bash"

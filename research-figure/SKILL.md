@@ -1,6 +1,7 @@
 ---
 name: research-figure
-description: 【学术研究·阶段5 图表可视化包】画论文配图、多面板图、投稿级导出、Matplotlib/Seaborn数据图、示意图/架构图/流程图/机制图、技术路线图、信息图、图形摘要、学术海报。用户说画图、出图、示意图、流程图、海报、配色、色盲友好时用。
+description: "【科研】【学术研究·阶段5 图表可视化包】画论文配图、多面板图、投稿级导出、Matplotlib/Seaborn数据图、示意图/架构图/流程图/机制图、技术路线图、信息图、图形摘要、学术海报。用户说画图、出图、示意图、流程图、海报、配色、色盲友好时用。"
+
 allowed-tools: Read Bash
 agent_created: true
 ---

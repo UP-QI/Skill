@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: statistical-power
-description: Calculates sample sizes and statistical power for study planning. Applies when someone asks "how many subjects/samples/replicates do I need", wants an a priori power analysis, a minimum detectable effect (MDE), a power curve, or needs to justify a sample size for a grant, IRB protocol, or pre-registration. Covers closed-form power for t-tests, ANOVA, proportions, correlations, chi-square, and regression, plus simulation-based (Monte Carlo) power for complex designs — logistic/Poisson regression, mixed models, cluster-randomized trials, survival, and interactions. Also handles requests that only mention an effect size, alpha, or "80% power" without saying "power analysis" explicitly. For laying out the study (randomization, blocking, factorial/DOE, crossover, sequential designs) use experimental-design; for analyzing data already collected and reporting it use statistical-analysis.
+description: "【科研】为研究规划计算样本量和统计功效，适用于「需要多少受试者、样本或重复」、先验功效分析、最小可检测效应（MDE）、功效曲线，或为基金申请、伦理审查方案和预注册论证样本量。涵盖 t 检验、方差分析、比例、相关、卡方和回归的解析功效，以及复杂设计的蒙特卡洛模拟功效——逻辑回归、Poisson 回归、混合模型、整群随机试验、生存分析和交互作用。也处理只提效应量、alpha 或「80% 功效」而未明说功效分析的请求。设计安排（随机化、区组、析因/DOE、交叉、序贯）用 experimental-design；已收集数据的分析和报告用 statistical-analysis。"
+
 allowed-tools: Read Write Edit Bash
 compatibility: Requires Python >=3.12 with statsmodels, scipy, numpy, pandas, and matplotlib. Optional comparison uses pingouin; survival extensions use lifelines (requires pandas<3). Installation needs network access unless packages are cached. Calculations run locally without credentials.
 license: MIT license

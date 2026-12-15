@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: scientific-brainstorming
-description: Facilitates evidence-aware scientific ideation with independent generation, structured discussion, explicit assumptions, transparent evaluation, adversarial review, and decision logs. Use for early-stage research brainstorming or prioritizing candidate directions; hand off empirical validation, study design, ethics or regulatory review, and clinical questions to appropriate experts or skills.
+description: "【科研】开展有证据意识的科研构思：独立生成、结构化讨论、明确假设、透明评估、对抗性审查和决策记录。适用于早期研究头脑风暴或候选方向排序；实证验证、研究设计、伦理或监管审查和临床问题交给相应专家或技能。"
+
 license: MIT
 compatibility: Core guidance works in any Agent Skills-compatible host. Optional bundled CLIs require Python 3.11+ and use only the standard library; they make no network or LLM calls and require no credentials.
 metadata:

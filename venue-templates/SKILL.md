@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: venue-templates
-description: Prepares journal manuscripts, conference papers, research posters, and grant documents using venue-specific formatting guidance and bundled LaTeX scaffolds. Supports selecting an official template, checking current page or anonymity rules, adapting academic writing to a venue, or inspecting a submission PDF.
+description: "【科研】按特定期刊或会议的排版要求并使用内置 LaTeX 脚手架，准备期刊稿件、会议论文、科研海报和基金文档，支持选择官方模板、核查当前页数或匿名规则、把学术写作适配到目标场合，以及检查投稿 PDF。"
+
 license: MIT license
 compatibility: Requires Python 3.11+ for helper scripts; LaTeX and Poppler command-line tools are optional for compilation and PDF inspection. Needs network access to verify current venue instructions.
 metadata:

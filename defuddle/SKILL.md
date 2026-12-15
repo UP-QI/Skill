@@ -1,6 +1,7 @@
 ---
 name: defuddle
-description: Extract clean Markdown from HTML pages with Defuddle CLI. 用户说「把网页正文提取成 Markdown」「网页转笔记」「抓文章去掉广告导航」时触发；需要本机 defuddle CLI。
+description: "【科研】Extract clean Markdown from HTML pages with Defuddle CLI. 用户说「把网页正文提取成 Markdown」「网页转笔记」「抓文章去掉广告导航」时触发；需要本机 defuddle CLI。"
+
 ---
 
 # Defuddle

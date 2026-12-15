@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: nature-shared
-description: Internal shared-reference support package for installed Nature Skills, including nature-writing, nature-polishing, nature-response, nature-reader, and nature-paper2ppt. Do not invoke it as a standalone user workflow. Load only the specific core or journal-format file requested by another Nature skill.
+description: "【科研】已安装 Nature 技能套件的内部共享参考支持包，服务于 nature-writing、nature-polishing、nature-response、nature-reader 和 nature-paper2ppt。不作为独立用户流程调用，只按需加载其他 Nature 技能指定的核心或期刊格式文件。"
+
 ---
 
 # Nature Shared References

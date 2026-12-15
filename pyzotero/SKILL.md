@@ -1,8 +1,8 @@
 ---
 disable-model-invocation: true
 name: pyzotero
-description: >-
-  Manages Zotero reference libraries using the pyzotero Python client: retrieves, creates, updates, and deletes items, collections, tags, and attachments via the Zotero Web API v3 or local API. Applies when working with Zotero libraries programmatically, managing bibliographic references, exporting citations, searching library contents, uploading PDF attachments, or building research automation workflows that integrate with Zotero.
+description: "【科研】用 pyzotero Python 客户端管理 Zotero 文献库：通过 Zotero Web API v3 或本地 API 增、删、改、查条目、分类、标签和附件。适用于以编程方式处理 Zotero 库、管理书目引用、导出引文、检索库内容、上传 PDF 附件，以及搭建与 Zotero 集成的研究自动化流程。"
+
 allowed-tools: Read Write Edit Bash
 license: MIT License
 compatibility: Requires Python 3.10+ and pyzotero 1.15.2. Remote access needs network access; private reads and writes need a Zotero API key. Local reads require Zotero 7+ with local API enabled; local writes require Zotero 10+ and separate local authorization.

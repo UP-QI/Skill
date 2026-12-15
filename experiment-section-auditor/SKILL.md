@@ -1,6 +1,7 @@
 ---
 name: experiment-section-auditor
-description: 审查实验与消融设计：每个实验是否对应主张、是否最小充分、结果是否按论证叙述。用户说实验设计合不合理时用。
+description: "【科研】审查实验与消融设计：每个实验是否对应主张、是否最小充分、结果是否按论证叙述。用户说实验设计合不合理时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

@@ -1,6 +1,7 @@
 ---
 name: nature-ref-verifier
-description: 核实参考文献真伪：逐条比对作者、标题、年份、卷期、页码，查 DOI 冲突，可批量校验并与 Zotero 同步。
+description: "【科研】核实参考文献真伪：逐条比对作者、标题、年份、卷期、页码，查 DOI 冲突，可批量校验并与 Zotero 同步。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

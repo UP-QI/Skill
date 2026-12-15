@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: hypothesis-generation
-description: Formulates evidence-bounded scientific questions, candidate hypotheses, rival explanations, causal or associational claims, discriminating predictions, measurements, and preregistration-ready analysis plans. Used when turning observations or preliminary findings into transparent, testable research plans without treating hypotheses as facts.
+description: "【科研】提出有证据边界的科学问题、候选假设、竞争性解释、因果或关联主张、可区分的预测、测量方案和可预注册的分析计划。用于把观察或初步发现转成透明、可检验的研究计划，不把假设当事实。"
+
 license: MIT
 compatibility: Python 3.11+ standard library. Bundled CLIs are deterministic and local-only; they accept bounded JSON, CSV, or Markdown and require no network, credentials, models, image services, or external packages.
 metadata:

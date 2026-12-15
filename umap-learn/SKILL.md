@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: umap-learn
-description: Applies UMAP-learn to nonlinear dimensionality reduction, 2D/3D embeddings, clustering preprocessing, supervised or semi-supervised UMAP, DensMAP, AlignedUMAP, and Parametric UMAP workflows.
+description: "【科研】用 UMAP-learn 做非线性降维、2D/3D 嵌入、聚类预处理、监督或半监督 UMAP、DensMAP、AlignedUMAP 和 Parametric UMAP 工作流。"
+
 license: BSD-3-Clause license
 compatibility: Requires Python 3.9+ and umap-learn; optional HDBSCAN, Matplotlib, and TensorFlow with Keras 3. Network access is needed for installation, not local fitting.
 metadata:

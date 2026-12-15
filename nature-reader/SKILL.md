@@ -1,6 +1,7 @@
 ---
 name: nature-reader
-description: 精读一篇论文：中英对照、图表方程定位、源文可溯。用户说翻译文献、精读这篇、对照原文时用。
+description: "【科研】精读一篇论文：中英对照、图表方程定位、源文可溯。用户说翻译文献、精读这篇、对照原文时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

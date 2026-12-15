@@ -1,6 +1,7 @@
 ---
 name: obsidian-headless
-description: Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian Sync or Obsidian Publish on a server, in CI, or from a terminal, or change a vault's Sync or Publish settings. 用户说「不开桌面端同步 / 发布 Obsidian 库」「命令行配 Sync / Publish」时触发；需要 ob CLI（Node.js 22+）。
+description: "Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian Sync or Obsidian Publish on a server, in CI, or from a terminal, or change a vault's Sync or Publish settings. 用户说「不开桌面端同步 / 发布 Obsidian 库」「命令行配 Sync / Publish」时触发；需要 ob CLI（Node.js 22+）。"
+
 ---
 
 # Obsidian Headless

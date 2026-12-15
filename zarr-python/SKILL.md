@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: zarr-python
-description: Stores and queries chunked N-D scientific arrays with Zarr-Python 3, including codecs, sharding, S3/GCS storage, and NumPy/Dask/Xarray integration. Use for array layout, bounded I/O, format migration, or scientific metadata preservation.
+description: "【科研】用 Zarr-Python 3 存储和查询分块 N 维科研数组，涵盖编解码器、分片、S3/GCS 存储和 NumPy/Dask/Xarray 集成。适用于数组布局、有边界的 I/O、格式迁移和科研元数据保留。"
+
 allowed-tools: Read Write Edit Bash
 license: MIT license
 compatibility: Requires Python 3.12+ and zarr 3.4.0 with NumPy 2+. Remote I/O needs network access, zarr[remote] and the protocol backend; private stores need provider credentials. CLI migration needs zarr[cli].

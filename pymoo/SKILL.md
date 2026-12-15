@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: pymoo
-description: Solves and validates single-, multi-, and many-objective optimization with pymoo, including NSGA-II, NSGA-III, MOEA/D, constraints, Pareto approximations, reference directions, and ZDT/DTLZ benchmarks for engineering and research problems.
+description: "【科研】用 pymoo 求解并验证单目标、多目标和超多目标优化，包括 NSGA-II、NSGA-III、MOEA/D、约束处理、帕累托近似、参考方向和 ZDT/DTLZ 基准，用于工程与研究问题。"
+
 license: Apache-2.0 license
 allowed-tools: Read Write Edit Bash
 compatibility: Requires Python 3.10+ and pymoo 0.6.2 with its NumPy, SciPy, matplotlib and autograd dependencies. Optional joblib for parallel runners, optuna for its algorithm wrapper, and dill for checkpoints. Network needed for installation only.

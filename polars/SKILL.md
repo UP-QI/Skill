@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: polars
-description: High-performance DataFrame library for Python ETL, analytics, and pandas migration. It supports expression-based data manipulation with lazy query optimization, parallel execution, streaming out-of-core processing, Arrow interoperability, and optional GPU execution.
+description: "【科研】高性能 Python DataFrame 库，用于 ETL、分析和从 pandas 迁移，支持基于表达式的数据操作、惰性查询优化、并行执行、流式超内存处理、Arrow 互操作以及可选 GPU 执行。"
+
 license: https://github.com/pola-rs/polars/blob/main/LICENSE
 allowed-tools: Read
 compatibility: Requires Python 3.10+ for Polars 1.44.2. Install with uv pip install; optional extras enable Excel, database, cloud, pandas/NumPy, and GPU integrations.

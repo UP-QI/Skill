@@ -1,6 +1,7 @@
 ---
 name: baoyu-diagram
-description: 画示意图、架构图、流程图、机制图，输出 SVG。用户说画个示意图、技术路线图时用。
+description: "【科研】画示意图、架构图、流程图、机制图，输出 SVG。用户说画个示意图、技术路线图时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

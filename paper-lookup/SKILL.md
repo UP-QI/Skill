@@ -1,6 +1,7 @@
 ---
 name: paper-lookup
-description: 查论文、检索文献、DOI/PMID 查题录、追引用、找开放全文、滚雪球补文献。承接 OpenAlex/Crossref/arXiv 等学术库检索。
+description: "【科研】查论文、检索文献、DOI/PMID 查题录、追引用、找开放全文、滚雪球补文献。承接 OpenAlex/Crossref/arXiv 等学术库检索。"
+
 allowed-tools: Read Bash
 ---
 

@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: experimental-design
-description: Designs experiments and studies BEFORE data is collected — choosing a design, randomizing, blocking, and laying out treatment combinations so results are interpretable. Use whenever someone is planning a study, asks how to assign subjects/samples to groups, mentions randomization, blocking, stratification, controls, factorial or fractional-factorial designs, design of experiments (DOE), screening many factors, response-surface optimization, crossover or repeated-measures or split-plot designs, cluster/group randomization, Latin squares, plate layouts, batch/run-order effects, replication vs. pseudoreplication, or sequential/adaptive/group-sequential designs. Trigger even for informal phrasings like "how should I set up this experiment", "how do I avoid confounding", "what's the best way to test these 6 factors", or "assign these mice to conditions". For computing the sample size or power once the design is chosen, use statistical-power; for analyzing data already collected, use statistical-analysis.
+description: "【科研】在采集数据之前设计实验与研究：选设计、随机化、设置区组、安排处理组合，保证结果可解释。只要用户在规划研究、问如何把受试者或样本分组、提到随机化、区组、分层、对照、析因与部分析因设计、试验设计 DOE、多因素筛选、响应面优化、交叉/重复测量/裂区设计、整群随机、拉丁方、孔板布局、批次与运行顺序效应、重复与伪重复、序贯/自适应/成组序贯设计，都应触发。即使用户只是问「实验怎么安排」「怎么避免混杂」「6 个因素怎么测」「把这些小鼠分到各条件」也要用。确定设计后算样本量或功效用 statistical-power，分析已收集的数据用 statistical-analysis。"
+
 allowed-tools: Read Write Edit Bash
 compatibility: Requires Python >=3.12 with numpy, pandas, and pydoe 1.5.0 (DOE matrices). Network access is needed only to install packages; no credentials are required.
 license: MIT license

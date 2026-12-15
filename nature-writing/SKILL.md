@@ -1,6 +1,7 @@
 ---
 name: nature-writing
-description: 写论文正文、重构论证、章节起草、首次投稿材料。用户说帮我写论文、改这一段、压缩正文时用。
+description: "【科研】写论文正文、重构论证、章节起草、首次投稿材料。用户说帮我写论文、改这一段、压缩正文时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

@@ -1,6 +1,7 @@
 ---
 name: nature-statistics
-description: 审查论文统计报告：实验单位、重复数、不确定度、检验方法、图注统计。用户说统计写得对不对时用。
+description: "【科研】审查论文统计报告：实验单位、重复数、不确定度、检验方法、图注统计。用户说统计写得对不对时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

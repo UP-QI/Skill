@@ -1,6 +1,7 @@
 ---
 name: idea-novelty-auditor
-description: 审查研究想法/选题的创新性风险：对比相关工作、危险基线、审稿人攻击点。用户说这个创新吗、有没有撞车时用。
+description: "【科研】审查研究想法/选题的创新性风险：对比相关工作、危险基线、审稿人攻击点。用户说这个创新吗、有没有撞车时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: baoyu-format-markdown
-description: Formats plain text or markdown files with frontmatter, titles, summaries, headings, bold, lists, and code blocks. Use when user asks to "format markdown", "beautify article", "add formatting", or improve article layout. Outputs to {filename}-formatted.md.
+description: "【科研】给纯文本或 Markdown 文件补上 frontmatter、标题、摘要、小标题、加粗、列表和代码块，输出为「文件名-formatted.md」。用户说格式化 Markdown、美化文章、加排版时用。"
+
 version: 1.57.0
 metadata:
   openclaw:

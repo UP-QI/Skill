@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: problem-driven-literature-review
-description: Write, diagnose, revise, or audit literature review, related work, introduction background, research-gap, and reference-selection sections using a problem-driven S-R-L-H-G-M-C-V protocol. Use for claim-first citation selection, literature-route organization, hidden-assumption analysis, direct competitor coverage, structural gap synthesis, review-baseline alignment, contribution mapping, and citation integrity in technical research papers.
+description: "【科研】用问题驱动的 S-R-L-H-G-M-C-V 协议撰写、诊断、修改或审查文献综述、相关工作、引言背景、研究缺口和参考文献选择部分，适用于主张优先的引文选择、文献路线组织、隐含假设分析、直接竞争对手覆盖、结构性缺口综合、综述基线对齐、贡献映射和技术论文的引文完整性。"
+
 ---
 
 # Problem-Driven Literature Review

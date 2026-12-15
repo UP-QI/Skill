@@ -1,6 +1,7 @@
 ---
 name: nature-figure
-description: 画论文配图、科研绘图、多面板图、投稿级导出（Python/R）。用户说帮我画图、出图时用。
+description: "【科研】画论文配图、科研绘图、多面板图、投稿级导出（Python/R）。用户说帮我画图、出图时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

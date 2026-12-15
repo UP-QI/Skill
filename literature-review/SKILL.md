@@ -1,6 +1,7 @@
 ---
 name: literature-review
-description: 做系统综述、范围综述、PRISMA筛选、研究综合，要求可复现检索与覆盖度记录时用。
+description: "【科研】做系统综述、范围综述、PRISMA筛选、研究综合，要求可复现检索与覆盖度记录时用。"
+
 allowed-tools: Read Write Edit Bash
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: knap
-description: Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-generate Markdown files, or format Defuddle output into a note. 用户说「用 Knap 模板批量生成笔记」「JSON/CSV 转 Markdown 笔记」时触发；需要本机 knap CLI（Node.js 20+）。
+description: "Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-generate Markdown files, or format Defuddle output into a note. 用户说「用 Knap 模板批量生成笔记」「JSON/CSV 转 Markdown 笔记」时触发；需要本机 knap CLI（Node.js 20+）。"
+
 ---
 
 # Knap

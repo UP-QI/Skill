@@ -1,6 +1,7 @@
 ---
 name: citation-management
-description: 整理参考文献格式、核对引文、DOI 转 BibTeX、按期刊要求排版引用。
+description: "【科研】整理参考文献格式、核对引文、DOI 转 BibTeX、按期刊要求排版引用。"
+
 allowed-tools: Read Write Edit Bash WebSearch WebFetch
 ---
 

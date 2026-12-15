@@ -1,6 +1,7 @@
 ---
 name: statistical-analysis
-description: 做统计分析：选检验、查假设、效应量、功效分析、样本量、APA 报告。用户说这组数据怎么分析、算显著性时用。
+description: "【科研】做统计分析：选检验、查假设、效应量、功效分析、样本量、APA 报告。用户说这组数据怎么分析、算显著性时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

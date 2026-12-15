@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: markdown-mermaid-writing
-description: Writes scientific Markdown documentation and Mermaid diagrams for workflows, relationships, timelines, and schemas. Provides syntax references, document templates, accessibility guidance, and version-aware rendering checks. Use when a user requests Markdown, Mermaid, or a text-based structural diagram; quantitative scientific figures require suitable plotting tools.
+description: "【科研】撰写科研 Markdown 文档和 Mermaid 图，用于流程、关系、时间线和模式图，提供语法参考、文档模板、无障碍指引和版本感知的渲染检查。用户要 Markdown、Mermaid 或文本结构图时用；定量科研图需要合适的绘图工具。"
+
 allowed-tools: Read Write Edit Bash
 license: Apache-2.0
 compatibility: Markdown authoring needs no runtime. Local rendering targets Mermaid and Mermaid CLI 12.0.0, Node.js 22.13+ and a supported Chromium browser. Package or CDN installation needs network access; no credentials required.

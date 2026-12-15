@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: scientific-critical-thinking
-description: Evaluates scientific claims and evidence quality. Applies to experimental design validity, biases and confounders, statistical interpretation, evidence grading frameworks (GRADE, Cochrane Risk of Bias), and teaching critical analysis. Supports evidence appraisal and identifying flaws; formal peer review writing belongs to peer-review.
+description: "【科研】评估科学主张和证据质量，适用于实验设计有效性、偏倚与混杂、统计解释、证据分级框架（GRADE、Cochrane 偏倚风险）和批判性分析教学。支持证据评价和发现缺陷；正式同行评审写作交给 peer-review。"
+
 allowed-tools: Read Write Edit
 license: MIT license
 compatibility: Analytical guidance needs no network. Optional figures via the scientific-schematics skill require OPENROUTER_API_KEY and outbound API access to OpenRouter.

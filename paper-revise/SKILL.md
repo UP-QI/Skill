@@ -1,6 +1,7 @@
 ---
 name: paper-revise
-description: 修改论文：按意见或目标改正文、调整结构与表达。用户说帮我改论文、返修正文时用。
+description: "【科研】修改论文：按意见或目标改正文、调整结构与表达。用户说帮我改论文、返修正文时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

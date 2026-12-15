@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: seaborn
-description: Creates Seaborn statistical visualizations with pandas integration for distributions, relationships, categorical comparisons, regression displays, pair plots, and heatmaps. Supports function and objects interfaces with explicit aggregation, uncertainty, and missing-data handling. Best suited to static exploratory plots; plotly covers interactive figures and scientific-visualization covers publication styling.
+description: "【科研】用 Seaborn 结合 pandas 做统计可视化，包括分布、关系、类别比较、回归展示、成对图和热力图，支持函数式和对象式接口，明确聚合、不确定性和缺失值处理。最适合静态探索图；交互图用 plotly，发表级样式用 scientific-visualization。"
+
 license: BSD-3-Clause license
 allowed-tools: Read Write Edit Bash
 compatibility: Requires Python 3.8+ with seaborn 0.13.2, NumPy, pandas, and Matplotlib; the tested current dependency stack requires Python 3.12+. Optional scipy/statsmodels for advanced regression or clustering, ipywidgets for notebook controls. Network only for installation or uncached example datasets.

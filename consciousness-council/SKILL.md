@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: consciousness-council
-description: Structures a multi-perspective council exercise for decisions, research trade-offs, and creative challenges. Simulates thinking archetypes, separates evidence from assumptions and values, and synthesizes a conditional recommendation. Use when the user requests a council, panel, devil's advocate analysis, "mind council", or deliberate comparison of perspectives on a difficult choice.
+description: "【科研】为决策、研究取舍和创意难题组织多视角「智囊团」推演：模拟不同思维原型，把证据、假设和价值观分开，最后给出带条件的建议。用户说要开智囊团、做反面观点分析或刻意比较多种视角时用。"
+
 license: MIT license
 metadata:
   version: "1.2"

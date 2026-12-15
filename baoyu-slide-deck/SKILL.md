@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: baoyu-slide-deck
-description: Generates professional slide deck images from content. Creates outlines with style instructions, then generates individual slide images. Use when user asks to "create slides", "make a presentation", "generate deck", "slide deck", or "PPT".
+description: "【科研】根据内容生成专业幻灯片图片：先做带风格说明的大纲，再逐页生成单张幻灯片图片。用户说做幻灯片、做演示、生成 PPT 时用。"
+
 version: 1.117.4
 metadata:
   openclaw:

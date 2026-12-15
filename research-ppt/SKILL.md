@@ -1,6 +1,7 @@
 ---
 name: research-ppt
-description: 【学术研究·阶段6 汇报演示包】做组会/开题/中期/答辩 PPT、网页版翻页幻灯片、端到端专业演示文稿、论文转学术PPT、科研报告slides、扫描件转PPT。用户说做PPT、汇报演示、幻灯片、开题答辩、论文转PPT时用。
+description: "【科研】【学术研究·阶段6 汇报演示包】做组会/开题/中期/答辩 PPT、网页版翻页幻灯片、端到端专业演示文稿、论文转学术PPT、科研报告slides、扫描件转PPT。用户说做PPT、汇报演示、幻灯片、开题答辩、论文转PPT时用。"
+
 allowed-tools: Read Bash
 agent_created: true
 ---

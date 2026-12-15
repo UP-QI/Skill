@@ -1,6 +1,7 @@
 ---
 name: paper-review
-description: Paper 模拟评审命令，多视角出审稿意见。用户说模拟审稿、预审论文、盲审模拟时用。
+description: "【科研】Paper 模拟评审命令，多视角出审稿意见。用户说模拟审稿、预审论文、盲审模拟时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: uncertainty-and-units
-description: Tracks physical units and propagates measurement uncertainty in scientific calculations using pint and uncertainties. Use for unit conversion and dimensional checking, GUM uncertainty budgets, Type A and Type B evaluation, coverage factors and expanded uncertainty, Monte Carlo propagation, significant-figure and plus-minus reporting, error propagation through curve fits, CODATA constants, auditing Python code for stripped units or broken uncertainty propagation, and order-of-magnitude plausibility checks using dimensionless groups (Reynolds, Peclet, Damkohler, Knudsen, Biot, Womersley), characteristic scales such as diffusion time or Debye length, and observed magnitude ranges. Trigger on "is this number physically reasonable", "sanity check these units", "what regime is this flow in", or a result that looks off by orders of magnitude.
+description: "【科研】用 pint 和 uncertainties 在科研计算中跟踪物理单位并传播测量不确定度，适用于单位换算与量纲检查、GUM 不确定度预算、A 类和 B 类评定、包含因子与扩展不确定度、蒙特卡洛传播、有效数字与正负号报告、曲线拟合的误差传播、CODATA 常数、审查 Python 代码中丢失单位或错误的不确定度传播，以及用无量纲群（雷诺数、佩克莱数、达姆科勒数、克努森数、毕渥数、沃默斯利数）、特征尺度（扩散时间、德拜长度）和观测数量级做数量级合理性检查。用户问「这个数物理上合理吗」「检查这些单位」「这流动属于什么流态」，或结果差了几个数量级时触发。"
+
 license: MIT
 compatibility: Requires Python 3.12+. The numeric CLIs need pint, uncertainties, NumPy, and SciPy; the static auditor is standard-library only. All bundled tooling runs locally with no network access.
 allowed-tools: Read Write Edit Bash

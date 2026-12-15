@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: research-grants
-description: Supports research proposal preparation and review for NSF, NIH, DOE, DARPA, and Taiwan NSTC, including opportunity-specific requirements, aims, review criteria, budgets, broader impacts, forms, and resubmissions. Use for investigator-authored grant development, compliance matrices, and proposal critiques.
+description: "【科研】支持科研项目申请书的准备与评审，面向美国 NSF、NIH、DOE、DARPA 以及中国台湾地区 NSTC 等机构，涵盖具体项目要求、研究目标、评审标准、预算、更广泛影响、表格和重新提交。用于研究者撰写申请书、合规对照矩阵和申请书批评。"
+
 allowed-tools: Read Write Edit Bash
 license: MIT license
 compatibility: Requires network access to verify current opportunities and agency instructions, or supplied dated official documents for a bounded review. Optional figures via scientific-schematics require OPENROUTER_API_KEY and outbound API access.

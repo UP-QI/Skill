@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: scikit-learn
-description: Supports machine learning in Python with scikit-learn. Applies when working with supervised learning (classification, regression), unsupervised learning (clustering, dimensionality reduction), model evaluation, hyperparameter tuning, preprocessing, or building ML pipelines. Provides comprehensive reference documentation for algorithms, preprocessing techniques, pipelines, and best practices.
+description: "【科研】用 scikit-learn 做 Python 机器学习，适用于监督学习（分类、回归）、无监督学习（聚类、降维）、模型评估、超参数调优、预处理和构建机器学习流水线，并提供算法、预处理、流水线与最佳实践的参考文档。"
+
 license: BSD-3-Clause license
 allowed-tools: Read Write Edit Bash
 compatibility: Requires Python 3.11+ and scikit-learn 1.9.1. NumPy, SciPy, and joblib are dependencies; bundled scripts also require pandas and matplotlib. Installation needs network access; bundled examples use local datasets without credentials.

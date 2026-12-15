@@ -1,6 +1,7 @@
 ---
 name: markitdown-skill
-description: 把 PDF/Word/Excel/PPT/网页转成 Markdown。用户说转格式、提取文档文字时用。
+description: "【科研】把 PDF/Word/Excel/PPT/网页转成 Markdown。用户说转格式、提取文档文字时用。"
+
 allowed-tools: Read,Write,Bash,Glob
 ---
 

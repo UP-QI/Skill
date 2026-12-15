@@ -1,6 +1,7 @@
 ---
 name: ppt-master
-description: 端到端做专业 PPT/演示文稿/课件/路演稿，含设计与排版。用户说做个 PPT、生成幻灯片时用。
+description: "【科研】端到端做专业 PPT/演示文稿/课件/路演稿，含设计与排版。用户说做个 PPT、生成幻灯片时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

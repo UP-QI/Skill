@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: sympy
-description: Performs exact symbolic mathematics with SymPy for algebra, calculus, equation solving, symbolic linear algebra, physics, and lambdify or LaTeX code generation. Use when a task needs symbolic results, explicit assumptions, or exact arithmetic; use NumPy or SciPy for purely numerical workloads.
+description: "【科研】用 SymPy 做精确符号数学运算，涵盖代数、微积分、方程求解、符号线性代数、物理，以及 lambdify 或 LaTeX 代码生成。需要符号结果、明确假设或精确算术时用；纯数值计算用 NumPy 或 SciPy。"
+
 license: https://github.com/sympy/sympy/blob/master/LICENSE
 allowed-tools: Read Write Edit Bash
 compatibility: Requires Python 3.9+ and SymPy 1.14.0. Optional NumPy/SciPy/Matplotlib, IPython/ipywidgets, or ANTLR 4.11 parser runtime for relevant examples. Compiled wrappers need a C/Fortran compiler and backend packages; emitting source needs no compiler. Network only for installation/docs.

@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: matplotlib
-description: Creates and customizes scientific plots with Matplotlib. Used for fine-grained control over plot elements, novel plot types, and scientific workflows. Export to PNG/PDF/SVG for publication. For quick statistical plots use seaborn; for interactive plots use plotly; for publication-ready multi-panel figures with journal styling, use scientific-visualization.
+description: "【科研】用 Matplotlib 创建和定制科研图表，可精细控制图表元素、实现新型图型和科研工作流，导出 PNG/PDF/SVG 供发表。快速统计图用 seaborn，交互图用 plotly，期刊风格的多面板发表级图用 scientific-visualization。"
+
 allowed-tools: Read Write Bash
 license: https://github.com/matplotlib/matplotlib/tree/main/LICENSE
 compatibility: Requires Python 3.11+ and Matplotlib 3.11.2. Bundled examples also use NumPy and SciPy; pandas examples need pandas, and Jupyter widgets need ipympl. Installation needs network access; local plotting needs no credentials.

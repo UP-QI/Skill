@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: scikit-survival
-description: Builds, evaluates, and audits right-censored or competing-risk survival workflows with scikit-survival, including leakage-safe preprocessing, model selection, probability prediction, and censoring-aware metrics.
+description: "【科研】用 scikit-survival 构建、评估和审查右删失或竞争风险的生存分析流程，包括无泄漏预处理、模型选择、概率预测和考虑删失的评估指标。"
+
 license: MIT
 compatibility: Requires Python 3.11+, uv, and the pinned scikit-survival 0.28.0 stack for executable examples. Bundled CLIs are local and network-free by default.
 allowed-tools: Read Write Edit Bash

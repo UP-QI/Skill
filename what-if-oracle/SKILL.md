@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: what-if-oracle
-description: Supports structured what-if scenario analysis for research planning, experimental contingencies, and scientific project decisions. Explores favorable, reference, adverse, wild-card, contrarian, and second-order scenarios with explicit assumptions, evidence, and decision triggers. Use to stress-test a research plan under uncertainty; scenario narratives do not estimate causal effects or calibrated forecast probabilities.
+description: "【科研】为研究规划、实验应急预案和科研项目决策做结构化的假设情景分析，覆盖有利、基准、不利、意外、逆向和二阶情景，并明确假设、证据和决策触发点。用于在不确定性下压力测试研究计划；情景叙述不估计因果效应，也不给出校准过的预测概率。"
+
 license: CC BY-NC-SA 4.0
 metadata:
   version: "1.3"

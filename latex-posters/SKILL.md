@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: latex-posters
-description: "Creates research posters in LaTeX using beamerposter, tikzposter, or baposter. Use for conference posters, academic presentations, multi-column scientific layouts, figure integration, typography, compilation, and PDF preflight."
+description: "【科研】用 beamerposter、tikzposter 或 baposter 在 LaTeX 中制作科研海报，适用于会议海报、学术展示、多栏科研版面、图片整合、字体排版、编译和 PDF 预检。"
+
 allowed-tools: Read Write Edit Bash
 compatibility: Requires a LaTeX distribution with the selected poster class and Poppler for PDF checks. Optional AI schematics require Python 3.10+, requests, network access, and OPENROUTER_API_KEY. baposter needs a separately supplied class file.
 metadata:

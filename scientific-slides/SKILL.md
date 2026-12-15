@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: scientific-slides
-description: Builds slide decks and presentations for research talks. Used for making PowerPoint slides, conference presentations, seminar talks, research presentations, thesis defense slides, or any scientific talk. Provides slide structure, design templates, timing guidance, and visual validation. Works with PowerPoint and LaTeX Beamer.
+description: "【科研】为科研报告制作幻灯片和演示文稿，适用于 PPT、会议报告、研讨会、研究汇报、论文答辩或任何科研演讲，提供页面结构、设计模板、时间控制和视觉校验，支持 PowerPoint 和 LaTeX Beamer。"
+
 allowed-tools: Read Write Edit Bash
 license: MIT license
 compatibility: Python 3.12+; requests for OpenRouter generation, Pillow for image PDFs, PyMuPDF for rendering, pypdf and python-pptx for validation and template editing. Generation needs network and OPENROUTER_API_KEY. Beamer needs TeX Live/MiKTeX; programmatic PPTX needs Node.js and PptxGenJS; rendering PPTX for review needs LibreOffice.

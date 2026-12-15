@@ -1,6 +1,7 @@
 ---
 name: nature-reviewer
-description: 模拟审稿：从审稿人视角评估创新性、有效性、主要与次要意见。用户说模拟审稿、投稿前自审时用。
+description: "【科研】模拟审稿：从审稿人视角评估创新性、有效性、主要与次要意见。用户说模拟审稿、投稿前自审时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

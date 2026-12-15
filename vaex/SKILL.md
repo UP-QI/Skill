@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: vaex
-description: Processes large tabular scientific datasets with Vaex expressions, filtered views, streamed statistics, binned visualizations, and file conversion. Use for larger-than-RAM HDF5, Arrow, CSV, or Parquet analysis, virtual feature engineering, or Vaex ML preprocessing; distinguishes these operations from estimators and conversions that materialize data.
+description: "【科研】用 Vaex 表达式、过滤视图、流式统计、分箱可视化和文件转换处理大型表格科研数据集，适用于超出内存的 HDF5、Arrow、CSV 或 Parquet 分析、虚拟特征工程和 Vaex 机器学习预处理；区别于会物化数据的估计器和转换。"
+
 allowed-tools: Read Write Edit Bash Grep Glob
 license: MIT license
 compatibility: Requires Python 3.9-3.12 for vaex-core 4.19.0; tested on Python 3.12. Install vaex-core plus vaex-hdf5, vaex-viz, or vaex-ml as needed. Package installation and remote data need network access; local workflows need no credentials.

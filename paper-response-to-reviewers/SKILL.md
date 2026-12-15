@@ -1,6 +1,7 @@
 ---
 name: paper-response-to-reviewers
-description: 逐点回复审稿意见、写 rebuttal/response letter、制定返修计划。用户说怎么回审稿人时用。
+description: "【科研】逐点回复审稿意见、写 rebuttal/response letter、制定返修计划。用户说怎么回审稿人时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: pptx-posters
-description: Creates and audits editable scientific posters in macro-free PowerPoint (.pptx) from author-approved local content and assets. Used when the requested deliverable is a PowerPoint research/conference poster and exact physical, printer, accessibility, provenance, and package-security checks are required.
+description: "【科研】用作者提供的本地内容和素材，在无宏 PowerPoint（.pptx）中创建和审查可编辑的科研海报。当交付物是 PowerPoint 科研或会议海报，且需要精确的物理尺寸、印刷、无障碍、来源和包安全检查时用。"
+
 license: MIT
 compatibility: Requires Python 3.10+, uv, and exact generation pins python-pptx 1.0.2, Pillow 12.3.0, and lxml 6.1.3. Validation and PPTX ZIP/XML inspection are local and network-free; final PowerPoint, accessibility, PDF, printer, and author review are manual.
 allowed-tools: Read Write Bash Glob Grep Python

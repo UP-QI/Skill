@@ -1,6 +1,7 @@
 ---
 name: research-submit
-description: 【学术研究·阶段7 审稿投稿包】投稿前模拟审稿、多视角预审、逐条回复审稿意见、写response/rebuttal、返修说明、选目标期刊、写cover letter、准备投稿材料清单、引用存在性核验、AI使用说明。用户说模拟审稿、回复审稿人、返修、投哪个期刊、cover letter、投稿时用。
+description: "【科研】【学术研究·阶段7 审稿投稿包】投稿前模拟审稿、多视角预审、逐条回复审稿意见、写response/rebuttal、返修说明、选目标期刊、写cover letter、准备投稿材料清单、引用存在性核验、AI使用说明。用户说模拟审稿、回复审稿人、返修、投哪个期刊、cover letter、投稿时用。"
+
 allowed-tools: Read Bash
 agent_created: true
 ---

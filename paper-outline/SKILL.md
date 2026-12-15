@@ -1,6 +1,7 @@
 ---
 name: paper-outline
-description: 搭论文大纲、检查章节逻辑与结构。用户说列提纲、大纲合不合理时用。
+description: "【科研】搭论文大纲、检查章节逻辑与结构。用户说列提纲、大纲合不合理时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

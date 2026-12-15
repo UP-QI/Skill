@@ -1,6 +1,7 @@
 ---
 name: obsidian-bases
-description: Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card views, kanban boards, filters, or formulas in Obsidian. 用户说「建 Obsidian 数据库视图 / Bases」「写 .base 文件」「看板 / 表格视图」时触发。
+description: "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card views, kanban boards, filters, or formulas in Obsidian. 用户说「建 Obsidian 数据库视图 / Bases」「写 .base 文件」「看板 / 表格视图」时触发。"
+
 ---
 
 # Obsidian Bases Skill

@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: stable-baselines3
-description: Trains and evaluates single-agent reinforcement learning with Stable Baselines3 (PPO, SAC, DQN, TD3, DDPG, A2C), Gymnasium custom environments, vectorized rollouts, callbacks, and checkpoint normalization. Applies to reproducible RL experiments, continuous control, discrete actions, and SB3-Contrib recurrent or masked policies.
+description: "【科研】用 Stable Baselines3（PPO、SAC、DQN、TD3、DDPG、A2C）训练和评估单智能体强化学习，支持 Gymnasium 自定义环境、向量化采样、回调和检查点规范化，适用于可复现的强化学习实验、连续控制、离散动作，以及 SB3-Contrib 的循环或掩码策略。"
+
 license: MIT license
 allowed-tools: Read Write Edit Bash
 compatibility: Requires Python 3.10+, PyTorch >= 2.8, and stable-baselines3 2.9.0. Gymnasium environments; optional extras for TensorBoard and Atari (ale-py).

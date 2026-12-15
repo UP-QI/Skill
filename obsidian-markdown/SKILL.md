@@ -1,6 +1,7 @@
 ---
 name: obsidian-markdown
-description: Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes. 用户说「写 Obsidian 风格笔记」「加双链 / 嵌入 / 标注 / 属性」时触发。
+description: "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes. 用户说「写 Obsidian 风格笔记」「加双链 / 嵌入 / 标注 / 属性」时触发。"
+
 ---
 
 # Obsidian Flavored Markdown Skill

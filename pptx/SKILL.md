@@ -3,10 +3,8 @@ disable-model-invocation: true
 name: pptx
 display_name: "PPT 演示文稿"
 display_name_en: "PowerPoint"
-description: >-
-  Use for anything touching .pptx/.potx: create decks and pitch decks, read and extract slide content and speaker notes, edit, combine, and work with templates and layouts.
-  凡是涉及 .pptx 或 .potx 的任务都用它：创建幻灯片与路演稿、读取与抽取内容（含备注）、编辑与合并、使用模板与版式，输出可直接使用的演示文稿。
-  触发词 / Trigger words：做 PPT、幻灯片、演示文稿、slides、deck、presentation、pptx、pitch deck
+description: "【科研】Use for anything touching .pptx/.potx: create decks and pitch decks, read and extract slide content and speaker notes, edit, combine, and work with templates and layouts. 凡是涉及 .pptx 或 .potx 的任务都用它：创建幻灯片与路演稿、读取与抽取内容（含备注）、编辑与合并、使用模板与版式，输出可直接使用的演示文稿。 触发词 / Trigger words：做 PPT、幻灯片、演示文稿、slides、deck、presentation、pptx、pitch deck"
+
 description_zh: "创建、读取、编辑 .pptx/.potx 演示文稿：幻灯片、版式、备注与模板。"
 description_en: "Creates, reads, and edits .pptx/.potx decks: slides, layouts, speaker notes, and templates."
 category: document

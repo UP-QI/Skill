@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: research-lookup
-description: "Compiles current scholarly evidence for a scientific manuscript or research brief when the user explicitly asks to gather literature, references, background evidence, competing findings, or a manuscript research packet. Uses Parallel Search by default, Parallel Extract for source retrieval, Parallel Research for explicitly deep/exhaustive work, optional explicit Parallel Chat, and optional Perplexity only when requested or allowed as a failure fallback."
+description: "【科研】当用户明确要求为科研稿件或研究简报收集文献、参考文献、背景证据、竞争性发现或研究资料包时，汇总当前学术证据。默认用 Parallel Search，用 Parallel Extract 取来源，明确要求深度或穷尽时用 Parallel Research，可选显式 Parallel Chat，仅在用户要求或作为失败兜底时用 Perplexity。"
+
 license: MIT license
 compatibility: Requires Python 3.10+ and network access; targets parallel-web-tools CLI 0.9.3 for Search, Extract, and Research. Explicit Chat requires requests and PARALLEL_API_KEY; optional Perplexity through openrouter.ai requires requests and OPENROUTER_API_KEY.
 metadata:

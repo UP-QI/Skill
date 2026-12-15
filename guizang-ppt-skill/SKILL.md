@@ -1,6 +1,7 @@
 ---
 name: guizang-ppt-skill
-description: 做网页版翻页 PPT（单 HTML），杂志风/瑞士风。用户说做 PPT、汇报演示、幻灯片时用。
+description: "【科研】做网页版翻页 PPT（单 HTML），杂志风/瑞士风。用户说做 PPT、汇报演示、幻灯片时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

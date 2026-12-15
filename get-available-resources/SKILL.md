@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: get-available-resources
-description: Detects host inventory and effective CPU, memory, disk, scheduler, container, and accelerator limits when a user asks for resource-aware planning or before a clearly resource-sensitive local workload. Produces a redacted JSON snapshot and conservative planning helpers without stress tests or assuming visible host hardware is usable.
+description: "【科研】在用户要做资源感知规划，或即将运行明显资源敏感的本地任务前，探测主机清单以及 CPU、内存、磁盘、调度器、容器和加速器的实际可用上限，输出脱敏 JSON 快照和保守的规划辅助信息；不做压力测试，也不假定可见硬件都可用。"
+
 license: MIT
 compatibility: Python 3.11+ on Linux, macOS, or Windows; standard library by default, optional psutil 7.2.2; accelerator management CLIs are optional read-only probes.
 metadata:

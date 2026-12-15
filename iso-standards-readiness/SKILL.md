@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: iso-standards-readiness
-description: Prepares and structurally reviews readiness evidence for ISO management-system and laboratory-competence standards - ISO 13485 medical device QMS, ISO 14971 device risk management, ISO/IEC 17025 testing and calibration laboratories, and ISO 15189 medical laboratories. Use when organizing declared scope, controlled documents, risk-management files, scope of accreditation, traceability, CAPA, external-provider controls, or bounded local evidence manifests, and when separating ISO certification from laboratory accreditation, FDA QMSR inspection, CLIA certification, MDSAP, and EU MDR/IVDR evidence boundaries. Not for legal applicability, compliance, certification, or accreditation decisions; contains no clause text.
+description: "【科研】为 ISO 管理体系和实验室能力标准（ISO 13485 医疗器械质量管理体系、ISO 14971 器械风险管理、ISO/IEC 17025 检测与校准实验室、ISO 15189 医学实验室）准备并结构性审查准备证据，涉及声明范围、受控文件、风险管理文件、认可范围、追溯性、CAPA、外部供方控制和有边界的本地证据清单，并区分 ISO 认证与实验室认可、FDA QMSR 检查、CLIA 认证、MDSAP 以及 EU MDR/IVDR 的证据边界。不做法律适用性、合规、认证或认可决定，也不含条款原文。"
+
 license: MIT
 compatibility: Python 3.11+; bundled CLIs use only the standard library and bounded local JSON/Markdown files, with no network access or credentials.
 allowed-tools: Read Write Bash Glob

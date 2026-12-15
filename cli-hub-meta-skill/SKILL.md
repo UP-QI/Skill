@@ -1,11 +1,7 @@
 ---
 name: cli-hub-meta-skill
-description: >-
-  Discover agent-native CLIs for professional software. Access the live catalog
-  to find tools for creative workflows, productivity, AI, and more.
-  用户说"让 AI 操作 Blender/OBS/Obsidian/剪映等软件"、"找某个软件有没有 CLI"、
-  "cli-hub 里有什么工具"、"给 Claude Code/Cursor 配软件控制能力"时触发。
-  CLI-Hub 元技能：先搜注册表，再只装任务需要的那一两个 CLI，不批量安装。
+description: "Discover agent-native CLIs for professional software. Access the live catalog to find tools for creative workflows, productivity, AI, and more. 用户说\"让 AI 操作 Blender/OBS/Obsidian/剪映等软件\"、\"找某个软件有没有 CLI\"、 \"cli-hub 里有什么工具\"、\"给 Claude Code/Cursor 配软件控制能力\"时触发。 CLI-Hub 元技能：先搜注册表，再只装任务需要的那一两个 CLI，不批量安装。"
+
 ---
 
 # CLI-Hub Meta-Skill

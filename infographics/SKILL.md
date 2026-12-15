@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: infographics
-description: "Creates and reviews infographics with Nano Banana 2 via OpenRouter. Use for statistical summaries, timelines, comparisons, processes, and visual explanations with supplied data or optional Sonar research. Supports ten layouts, eight style presets, reference images, and accessible palette starting points."
+description: "【科研】用 Nano Banana 2 经 OpenRouter 生成和审阅信息图，适用于统计摘要、时间线、对比、流程和可视化解释，可基于给定数据或可选的 Sonar 检索，支持十种布局、八种风格预设、参考图和无障碍配色起点。"
+
 compatibility: Requires Python 3.10+ with requests installed, network access, and OPENROUTER_API_KEY for generation, review, or research.
 allowed-tools: Read Write Edit Bash
 metadata:

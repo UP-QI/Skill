@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: parallel-web
-description: "Uses Parallel CLI for web search, URL extraction, deep research, structured data enrichment, entity discovery, and recurring web monitoring. Best for requests that explicitly need current web evidence, academic-source discovery, repeated entity lookups, exhaustive reports, or ongoing change tracking."
+description: "【科研】用 Parallel CLI 做网页搜索、URL 提取、深度研究、结构化数据丰富、实体发现和周期性网页监控，适合明确需要最新网络证据、学术来源发现、重复实体查询、详尽报告或持续变化追踪的请求。"
+
 license: MIT
 compatibility: Requires parallel-cli 0.9.3, internet access, and a Parallel API key or CLI login. Python package installation requires Python 3.10+.
 metadata:

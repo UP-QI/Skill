@@ -2,7 +2,8 @@
 name: fanko-academic-humanizer-zh
 display_name: 论文去 AI 味（中文版）
 display_name_en: Academic Humanizer (Chinese)
-description: 给用 AI 辅助写的学术文字去掉 AI 腔：期刊和会议论文、本科和研究生毕业论文、国家自然科学基金等项目申请书都能改。删「随着……的快速发展」「综上所述」「具有重要意义」这类套话，拆长句，去掉空泛升华和凑数的排比，「进行」「实现」「提升」改成具体动作和数字。数字、公式、引用标号、专有名词、实验结论的强弱一律不动，不编造文献；可以照作者过去的文章调风格。英文论文按原版规则改。用户说「这段论文 AI 味太重」「帮我把摘要改得像人写的」「申请书的立项依据太空」「改一下绪论的套话」，或贴一段学术文字要求润色、去 AI 腔时使用。只改表达，不帮人规避学术不端检测，不保证通过任何检测工具。基于开源项目 academic-humanizer（MIT）改编。
+description: "【科研】给用 AI 辅助写的学术文字去掉 AI 腔：期刊和会议论文、本科和研究生毕业论文、国家自然科学基金等项目申请书都能改。删「随着……的快速发展」「综上所述」「具有重要意义」这类套话，拆长句，去掉空泛升华和凑数的排比，「进行」「实现」「提升」改成具体动作和数字。数字、公式、引用标号、专有名词、实验结论的强弱一律不动，不编造文献；可以照作者过去的文章调风格。英文论文按原版规则改。用户说「这段论文 AI 味太重」「帮我把摘要改得像人写的」「申请书的立项依据太空」「改一下绪论的套话」，或贴一段学术文字要求润色、去 AI 腔时使用。只改表达，不帮人规避学术不端检测，不保证通过任何检测工具。基于开源项目 academic-humanizer（MIT）改编。"
+
 description_zh: 贴一段论文、毕业论文或基金申请书，它删掉套话、拆开长句，把空话换成原文里已有的具体结果；数字、公式、引用和结论强弱一个不动，缺证据的地方标出来让你补。用的时候说「用论文去AI味技能」。基于开源项目 academic-humanizer（MIT） 改编。
 description_en: Paste a paper, thesis or grant proposal section; it removes formulaic AI phrasing and splits long sentences while keeping every number, formula, citation and the strength of each claim, and flags missing evidence for you to fill in.
 examples_zh:

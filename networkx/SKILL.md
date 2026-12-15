@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: networkx
-description: Creates, analyzes, and visualizes complex networks and graphs in Python with NetworkX. Use when working with network/graph data structures, computing graph algorithms (shortest paths, centrality, clustering), detecting communities, generating synthetic networks (random, scale-free, small-world), reading/writing graph file formats, or drawing network topologies. Common applications include social, biological, transportation, and citation networks.
+description: "【科研】用 Python 的 NetworkX 创建、分析和可视化复杂网络与图，适用于图数据结构、图算法（最短路、中心性、聚类）、社区发现、生成合成网络（随机、无标度、小世界）、读写图文件格式和绘制网络拓扑。常见于社交、生物、交通和引文网络。"
+
 license: 3-clause BSD license
 compatibility: Requires Python >=3.12 (excluding 3.14.1) and NetworkX 3.7. NumPy, SciPy, pandas and Matplotlib support numerical, tabular and drawing examples; optional integrations need their own packages. No credentials; network needed only for installation or remote data.
 metadata:

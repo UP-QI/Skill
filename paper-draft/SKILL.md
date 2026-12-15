@@ -1,6 +1,7 @@
 ---
 name: paper-draft
-description: 逐段写论文初稿、扩写正文、按大纲填充内容。用户说写引言/方法/结果/讨论时用。
+description: "【科研】逐段写论文初稿、扩写正文、按大纲填充内容。用户说写引言/方法/结果/讨论时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

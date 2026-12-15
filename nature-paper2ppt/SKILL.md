@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: nature-paper2ppt
-description: Create or improve a Chinese academic PPTX from a scientific paper or research reading notes, with source figures and speaker notes. Use for 论文做PPT、文献汇报、组会PPT and paper-based conference or defense presentations.
+description: "【科研】Create or improve a Chinese academic PPTX from a scientific paper or research reading notes, with source figures and speaker notes. Use for 论文做PPT、文献汇报、组会PPT and paper-based conference or defense presentations."
+
 ---
 
 # Paper-to-PPTX — Router

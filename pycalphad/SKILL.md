@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: pycalphad
-description: Computes finite-temperature CALPHAD equilibria, phase fractions, and phase compositions from thermodynamic TDB databases using pycalphad. Use for alloy phase stability, equilibrium temperature sweeps, tie lines, lever-rule checks, or reproducible phase-fraction calculations with explicit components and mole-fraction conditions.
+description: "【科研】用 pycalphad 从热力学 TDB 数据库计算有限温度下的 CALPHAD 平衡、相分数和相成分，适用于合金相稳定性、平衡温度扫描、连线、杠杆定律核查，以及明确组分和摩尔分数条件下的可复现相分数计算。"
+
 license: MIT
 compatibility: Requires Python 3.12+, pycalphad 0.11.2, and NumPy. Installation needs network access; calculations run locally without credentials. Real-material predictions require a suitable licensed thermodynamic database.
 metadata:

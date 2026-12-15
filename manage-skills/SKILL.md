@@ -1,6 +1,7 @@
 ---
 name: manage-skills
-description: Manage the user's shared agent-skill library via skills-manager-cli — install, update, remove, deploy or undeploy skills per agent or into a project's own agent directories, manage presets, organize tags, search, and adopt existing skills. Use this whenever the user wants Claude Code, Codex, Grok Build (formerly Cursor), or another agent to gain or lose a skill (globally or in one repo), wants to organize the central library, or asks what is installed or deployed. Prefer this over direct agent-folder installs because Skills Manager preserves source metadata, preset membership, updates, and cross-agent deployment state.
+description: "通过 skills-manager-cli 管理共享的智能体技能库：安装、更新、移除、部署或取消部署技能到各智能体或项目目录，管理预设、标签、搜索和采纳现有技能。当用户想让 Claude Code、Codex、Grok Build（原 Cursor）等智能体增减技能、整理中央技能库，或询问安装部署情况时用。优于直接往智能体目录安装，因为它保留来源信息、预设成员、更新记录和跨智能体部署状态。"
+
 ---
 
 ## Before doing anything

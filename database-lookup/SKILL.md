@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: database-lookup
-description: Queries documented public database APIs with explicit endpoints, filters, pagination, and provenance. Used when a scientific, regulatory, financial, or other database-backed fact must be retrieved reproducibly from a named source rather than inferred from general knowledge.
+description: "【科研】按明确的接口、过滤条件、分页和来源记录查询公开数据库 API。需要把科研、监管、金融等数据库事实从指定来源可复现地取出，而不是靠常识推断时用。"
+
 allowed-tools: Read Bash
 license: MIT
 metadata:

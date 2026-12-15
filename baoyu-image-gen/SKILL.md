@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: baoyu-image-gen
-description: AI image generation with OpenAI GPT Image 2.5, Azure OpenAI, Google, OpenRouter, DashScope, Z.AI GLM-Image, MiniMax, Jimeng, Seedream, Replicate and Agnes APIs. Supports text-to-image, reference images, aspect ratios, and batch generation from saved prompt files. Sequential by default; use batch parallel generation when the user already has multiple prompts or wants stable multi-image throughput. Use when user asks to generate, create, or draw images.
+description: "【科研】通过 OpenAI GPT Image 2.5、Azure OpenAI、Google、OpenRouter、DashScope、智谱 GLM-Image、MiniMax、即梦、Seedream、Replicate 和 Agnes 等 API 做 AI 生图，支持文生图、参考图、宽高比和从提示词文件批量生成。默认顺序执行；已有多个提示词或需要稳定的多图产出时可并行批量。用户说生成、创建或画图片时用。"
+
 version: 2.2.0
 metadata:
   openclaw:

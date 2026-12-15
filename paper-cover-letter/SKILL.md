@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: paper-cover-letter
-description: Draft, revise, or diagnose an academic journal cover letter (submission letter to the editor) once the manuscript is essentially complete. Use for the submission statement, a non-overclaiming contribution summary, scope-fit argument for the target journal, originality and ethics declarations, suggested or opposed reviewers, and corresponding-author details. Reuse the manuscript's established problem and contributions instead of inventing them; defer final language polishing to paper-polisher.
+description: "【科研】在稿件基本完成后起草、修改或诊断学术期刊投稿信（致编辑的信），包括投稿说明、不夸大的贡献概述、与目标期刊范围的契合论证、原创性和伦理声明、推荐或回避的审稿人，以及通讯作者信息。复用稿件已有的问题和贡献，不凭空编造；最终语言润色交给 paper-polisher。"
+
 ---
 
 # Paper Cover Letter

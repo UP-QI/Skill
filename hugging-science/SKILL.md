@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: hugging-science
-description: Discovers and evaluates scientific datasets, models, methodology posts, and Spaces through the Hugging Science catalog. Used when selecting scientific ML resources in biology, chemistry, genomics, materials, climate, physics, astronomy, medicine, mathematics, protein design, single-cell analysis, or PDE modeling, and when checking their actual datasets, Transformers, native-runtime, Inference Providers, or Gradio interfaces.
+description: "【科研】通过 Hugging Science 目录发现和评估科研数据集、模型、方法文章和 Spaces。适用于在生物、化学、基因组学、材料、气候、物理、天文、医学、数学、蛋白设计、单细胞分析和 PDE 建模中挑选科研机器学习资源，并核查其数据集、Transformers、原生运行时、推理服务或 Gradio 界面。"
+
 compatibility: Requires Python 3.10+ and network access for the standard-library catalog fetcher. Resource use needs the matching scientific runtime; optional HF_TOKEN for gated access.
 metadata:
   version: "1.5"

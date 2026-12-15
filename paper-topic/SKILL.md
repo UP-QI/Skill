@@ -1,6 +1,7 @@
 ---
 name: paper-topic
-description: 选题：把模糊方向收敛为可研究的问题（RQ）、找创新点。用户说不知道研究什么、帮我定选题时用。
+description: "【科研】选题：把模糊方向收敛为可研究的问题（RQ）、找创新点。用户说不知道研究什么、帮我定选题时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

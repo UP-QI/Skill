@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: aeon
-description: This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, segmentation, and similarity search. Use when working with temporal data, sequential patterns, or time-indexed observations requiring specialized algorithms beyond standard ML approaches. Particularly suited for univariate and multivariate time series analysis with scikit-learn compatible APIs.
+description: "【科研】用 aeon 做时间序列机器学习：分类、回归、聚类、预测、异常检测、分段和相似性搜索。适用于时序数据、序列模式，以及需要专门算法处理的单变量与多变量时间序列，接口与 scikit-learn 兼容。"
+
 license: BSD-3-Clause license
 allowed-tools: Read Write Edit Bash
 compatibility: Requires Python 3.11-3.14 and aeon 1.6.0. Optional stumpy for matrix profiles, TensorFlow for deep learning. Network needed only for installation and remote datasets/results.

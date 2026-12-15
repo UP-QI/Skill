@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: statsmodels
-description: Fits and diagnoses Python statistical models including OLS, GLM, discrete and mixed models, ARIMA and SARIMAX. Supports coefficient inference, marginal effects, model comparison and time series forecasting with explicit design and uncertainty checks. Used for econometrics and statistical modeling; for guided test selection with APA reporting, see statistical-analysis.
+description: "【科研】用 Python 拟合和诊断统计模型，包括 OLS、GLM、离散与混合模型、ARIMA 与 SARIMAX，支持系数推断、边际效应、模型比较和时间序列预测，并做明确的设计与不确定性检查。用于计量经济学和统计建模；有指导的检验选择与 APA 报告见 statistical-analysis。"
+
 allowed-tools: Read Write Edit Bash
 compatibility: Requires Python 3.10+ and statsmodels 0.15.0; the tested NumPy 2.5.3/SciPy 1.18.1 stack needs Python 3.12+. Plotting needs matplotlib; predictive metrics need scikit-learn. Network access is needed only for installation or documentation; no credentials.
 license: BSD-3-Clause license

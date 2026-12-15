@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: torch-geometric
-description: Supports PyTorch Geometric (PyG) graph neural networks — node/link/graph classification, message passing (GCN, GAT, GraphSAGE, GIN), heterogeneous graphs, neighbor sampling, and custom datasets. Use when working with torch_geometric, not for general NetworkX analytics or non-graph PyTorch models.
+description: "【科研】用 PyTorch Geometric（PyG）做图神经网络——节点、链接和图分类，消息传递（GCN、GAT、GraphSAGE、GIN），异质图，邻居采样和自定义数据集。适用于 torch_geometric，不用于一般 NetworkX 分析或非图 PyTorch 模型。"
+
 license: MIT license
 compatibility: Requires Python 3.10+, PyTorch 2.9+, and torch-geometric 2.8.0.post1. Optional pyg-lib, torch-scatter and torch-sparse wheels must match Python, OS, PyTorch and CUDA/CPU. Network access is needed only for installation and dataset/model downloads.
 metadata:

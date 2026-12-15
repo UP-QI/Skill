@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: baoyu-cover-image
-description: Generates article cover images with 5 dimensions (type, palette, rendering, text, mood) combining 11 color palettes and 7 rendering styles. Supports cinematic (2.35:1), widescreen (16:9), and square (1:1) aspects. Use when user asks to "generate cover image", "create article cover", or "make cover".
+description: "【科研】按类型、配色、渲染、文字、氛围五个维度生成文章封面图，内置 11 种配色方案和 7 种渲染风格，支持电影宽幅 2.35:1、宽屏 16:9 和方形 1:1。用户说生成封面图、做文章封面时用。"
+
 version: 1.117.5
 metadata:
   openclaw:

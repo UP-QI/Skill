@@ -1,6 +1,7 @@
 ---
 name: journal-recommender
-description: 推荐目标期刊：按主题、创新性、被引匹配期刊。用户说投哪个期刊、选什么杂志时用。
+description: "【科研】推荐目标期刊：按主题、创新性、被引匹配期刊。用户说投哪个期刊、选什么杂志时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

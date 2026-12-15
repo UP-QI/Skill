@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: read-paper-to-notes
-description: Read an academic-paper PDF or supplied full text and turn it into a faithful, structured Markdown deep-reading note. Use when the user provides a research paper and asks to read, explain, summarize, take notes, extract its problem, method, equations, experiments, results, limitations, or research implications, or fill a paper-note template. Use paper-only analysis by default and verified enrichment when the user requests code, datasets, metadata, or related-paper context. Do not use for rewriting the user's own manuscript or synthesizing multiple papers into a literature review.
+description: "【科研】读科研论文 PDF 或给定全文，转成忠实、结构化的 Markdown 精读笔记。用户提供论文并要求阅读、讲解、摘要、记笔记，或提取问题、方法、公式、实验、结果、局限和研究启示，或填写论文笔记模板时用。默认只做论文本身分析；用户要求代码、数据集、元数据或相关论文背景时，才做经过验证的补充。不用于改写用户自己的稿件，也不用于把多篇论文综合成综述。"
+
 ---
 
 # Read Paper to Notes

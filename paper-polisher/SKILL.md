@@ -1,6 +1,7 @@
 ---
 name: paper-polisher
-description: 润色或中英互译 TeX 论文，保持公式、引用、数值不变。用户说润色、翻译、改语言表达时用。
+description: "【科研】润色或中英互译 TeX 论文，保持公式、引用、数值不变。用户说润色、翻译、改语言表达时用。"
+
 ---
 
 <!-- ORIGINAL_FRONTMATTER (auto-skills, kept for restore) -->

@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: pymatgen
-description: Analyzes, validates, converts, and transforms materials structures and computed materials data with pymatgen. Use for local phase diagrams, symmetry sensitivity, electronic-structure I/O, and bounded Materials Project queries.
+description: "【科研】用 pymatgen 分析、验证、转换和处理材料结构与计算材料数据，适用于局域相图、对称性敏感性、电子结构输入输出和有边界的 Materials Project 查询。"
+
 license: MIT
 compatibility: Python 3.11+ with uv. The verified snapshot uses pymatgen 2026.9.24, pymatgen-core 2026.9.23, and mp-api 0.46.5. Bundled help and planning CLIs use only the standard library; local scientific execution lazily requires the pinned pymatgen packages. Materials Project access additionally requires explicit network approval and the single named secret MP_API_KEY.
 allowed-tools: Read Write Bash Glob Python

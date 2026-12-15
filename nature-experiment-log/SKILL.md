@@ -1,7 +1,8 @@
 ---
 disable-model-invocation: true
 name: nature-experiment-log
-description: "标准化实验日志记录——直接上传或读取本地图片、语音和文字，产出带 YAML frontmatter 的 Markdown；可选集成飞书 CLI 与 Obsidian。"
+description: "【科研】标准化实验日志记录——直接上传或读取本地图片、语音和文字，产出带 YAML frontmatter 的 Markdown；可选集成飞书 CLI 与 Obsidian。"
+
 license: MIT
 metadata:
   author: Jiahao8595
