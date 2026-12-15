@@ -5,6 +5,7 @@
   "path_key": "hypothesis-generation",
   "enabled": true,
   "tags": [
+    "01-文献检索与科研工具-scientific-agent-skills",
     "02-选题与立项",
     "功能-选题"
   ],

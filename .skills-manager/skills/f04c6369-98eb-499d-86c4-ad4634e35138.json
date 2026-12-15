@@ -5,6 +5,7 @@
   "path_key": "peer-review",
   "enabled": true,
   "tags": [
+    "01-文献检索与科研工具-scientific-agent-skills",
     "10-投稿审稿与返修",
     "功能-审稿"
   ],
