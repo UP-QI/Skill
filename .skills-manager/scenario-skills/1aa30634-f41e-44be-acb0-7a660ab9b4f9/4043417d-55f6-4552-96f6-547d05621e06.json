@@ -3,5 +3,12 @@
   "scenario_id": "1aa30634-f41e-44be-acb0-7a660ab9b4f9",
   "skill_id": "4043417d-55f6-4552-96f6-547d05621e06",
   "sort_order": 0,
-  "tools": {}
+  "tools": {
+    "codebuddy": true,
+    "codex": true,
+    "deepseek_harness": true,
+    "github_copilot": true,
+    "workbuddy": true,
+    "zcode": true
+  }
 }
